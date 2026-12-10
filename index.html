@@ -4,122 +4,99 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>데이지타로 — 하루 한 장, 마음을 여는 타로</title>
-<meta name="description" content="알림과 위젯에서 바로 뽑는 오늘의 타로 카드. 딥 타로, 페어 타로, 사주방까지.">
-<meta property="og:title" content="데이지타로 — 하루 한 장, 마음을 여는 타로"><meta property="og:description" content="알림과 위젯에서 바로 뽑는 오늘의 타로 카드. 딥 타로, 페어 타로, 사주방까지.">
+<meta name="description" content="알림에서 바로 뽑는 오늘의 타로 카드. 딥 타로, 페어 타로, 사주방까지.">
+<meta property="og:title" content="데이지타로 — 하루 한 장, 마음을 여는 타로"><meta property="og:description" content="알림에서 바로 뽑는 오늘의 타로 카드. 딥 타로, 페어 타로, 사주방까지.">
 <meta property="og:image" content="https://dankim9215-debug.github.io/daisytarot-site/assets/card_01.webp"><meta property="og:type" content="website">
 <link rel="icon" href="assets/icon.png"><link rel="alternate" hreflang="ko" href="https://dankim9215-debug.github.io/daisytarot-site/"><link rel="alternate" hreflang="en" href="https://dankim9215-debug.github.io/daisytarot-site/en/"><link rel="alternate" hreflang="es" href="https://dankim9215-debug.github.io/daisytarot-site/es/"><link rel="alternate" hreflang="x-default" href="https://dankim9215-debug.github.io/daisytarot-site/en/">
 <script>(function(){try{var k=localStorage.getItem('dt-lang');if(k){if(k!=='ko')location.replace(k+'/');return}
 var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();
 if(l.indexOf('ko')===0)return;location.replace(l.indexOf('es')===0?'es/':'en/')}catch(e){}})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>*{box-sizing:border-box}body{margin:0;background:#fff;color:#231C33;font-family:'Noto Sans KR',system-ui,sans-serif}
-a{color:#4B32A8}a:hover{color:#2F1F70}img{display:block}
-.w{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px}
-.serif{font-family:'Gowun Batang',serif}.latin{font-family:'Cormorant Garamond',serif}
+a{color:#4B32A8}img{display:block}
+.w{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+.serif{font-family:'Gowun Batang',serif}
 header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#231C33;font-weight:700;font-size:22px}
 nav.top{display:flex;align-items:center;gap:22px;flex-wrap:wrap;font-size:15px}nav.top a{text-decoration:none;color:#4E4660}
 .pill{background:#231C33;color:#fff!important;padding:12px 20px;border-radius:999px;font-weight:700}
 .langs{display:flex;gap:4px;border:1px solid #E3DACB;border-radius:999px;padding:3px}
-.langs a{font-size:13px;padding:6px 10px;border-radius:999px;color:#4E4660}.langs a[aria-current]{background:#F1ECFB;color:#4B32A8;font-weight:700}
-.row{display:flex;flex-wrap:wrap;align-items:center;gap:56px}.col{flex:1 1 440px;min-width:0}
-h1{margin:0;font-size:58px;line-height:1.18;letter-spacing:-.03em}h2{margin:0;font-size:42px;line-height:1.25;letter-spacing:-.02em}
-.lead{margin:0;font-size:18px;line-height:1.75;color:#4E4660;max-width:520px}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.langs a{font-size:13px;padding:6px 10px;border-radius:999px}.langs a[aria-current]{background:#F1ECFB;color:#4B32A8;font-weight:700}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:56px}.col{flex:1 1 420px;min-width:0}
+h1{margin:0;font-size:56px;line-height:1.2;letter-spacing:-.03em}h2{margin:0;font-size:36px;line-height:1.3;letter-spacing:-.02em}
+.lead{margin:0;font-size:18px;line-height:1.7;color:#4E4660}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;padding:16px 26px;border-radius:16px;font-size:17px;font-weight:700}
-.btn.dark{background:#231C33;color:#fff}.btn.ghost{background:#fff;color:#231C33;border:1px solid #D8CEC0}
+.btn.dark{background:#231C33;color:#fff}.btn.ghost{color:#231C33;border:1px solid #D8CEC0}
 .tag{font-size:12px;font-weight:700;color:#8E7BD6;background:#F1ECFB;padding:4px 8px;border-radius:999px}
-dl.facts{margin:10px 0 0;display:flex;gap:24px 28px;flex-wrap:wrap;border-top:1px solid #E3DACB;padding-top:18px}
-dl.facts dt{font-size:12px;color:#7A7088}dl.facts dd{margin:2px 0 0;font-size:18px}
-.sky{background:url(assets/sky.webp) center 30%/cover;height:600px;border-radius:36px;position:relative;overflow:hidden}
-.kicker{font-size:18px;color:#A0937F;letter-spacing:.08em}
-section.band{border-top:1px solid #E8E0D2;border-bottom:1px solid #E8E0D2;padding:88px 0}
-.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
-.shot{border-radius:30px;padding-top:28px;display:flex;justify-content:center;overflow:hidden;height:400px}
-.shot img{width:230px;height:495px;object-fit:cover;object-position:top;border-radius:26px 26px 0 0;border:7px solid;border-bottom:none}
-blockquote{margin:0;font-size:16px;line-height:1.6;color:#3D3550;padding-left:14px;border-left:2px solid}
-@media (max-width:640px){h1{font-size:42px}h2{font-size:32px}.sky{height:540px}}</style>
+.meta{font-size:14px;color:#7A7088}
+section{padding-top:96px;padding-bottom:96px}
+.cards{position:relative;height:460px}
+.cards img{position:absolute;width:240px;height:400px;object-fit:cover;border-radius:16px;box-shadow:0 24px 48px -16px rgba(50,30,100,.4)}
+.cards .back{left:calc(50% - 210px);top:30px;transform:rotate(-8deg)}.cards .front{left:calc(50% - 50px);top:10px;transform:rotate(5deg)}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.shot{border-radius:28px;padding-top:28px;display:flex;justify-content:center;overflow:hidden;height:380px}
+.shot img{width:220px;height:473px;object-fit:cover;object-position:top;border-radius:24px 24px 0 0;border:7px solid;border-bottom:none}
+@media (max-width:640px){h1{font-size:40px}h2{font-size:28px}.cards{height:380px}.cards img{width:190px;height:317px}.cards .back{left:calc(50% - 165px)}.cards .front{left:calc(50% - 30px)}}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="dt-tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#4A2FD0"/></linearGradient><radialGradient id="dt-core"><stop offset="0" stop-color="#FFD866"/><stop offset="1" stop-color="#FFB020"/></radialGradient></defs></svg>
 <header class="w">
   <a class="brand" href="#top"><svg width="36" height="36" viewBox="14 14 80 80" aria-hidden="true" style="flex:none"><rect x="14" y="14" width="80" height="80" rx="22" fill="url(#dt-tile)"/><g fill="#fff"><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(0 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(45 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(90 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(135 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(180 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(225 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(270 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(315 54 54)"/></g><circle cx="54" cy="54" r="7.5" fill="url(#dt-core)"/></svg><span class="serif">데이지타로</span></a>
-  <nav class="top" aria-label="데이지타로"><a href="#today">오늘의 카드</a><a href="#rooms">네 곳의 방</a><a href="#decks">카드 덱</a>
+  <nav class="top" aria-label="데이지타로"><a href="#today">오늘의 카드</a><a href="#rooms">방</a><a href="#decks">덱</a>
     <span class="langs" role="group" aria-label="언어"><a href="" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('dt-lang','ko')}catch(e){}" aria-current="true">한국어</a><a href="en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dt-lang','en')}catch(e){}">English</a><a href="es/" hreflang="es" lang="es" onclick="try{localStorage.setItem('dt-lang','es')}catch(e){}">Español</a></span><a class="pill" href="#start">앱 설치하기</a></nav>
 </header>
 <main>
-<section id="top" class="w row" style="padding-top:24px;padding-bottom:64px">
-  <div class="col" style="display:flex;flex-direction:column;gap:22px">
-    <span class="latin" style="font-style:italic;font-size:20px;color:#8E7BD6">A card a day, Daisy Tarot</span>
+<section id="top" class="w row" style="padding-top:40px">
+  <div class="col" style="display:flex;flex-direction:column;gap:24px">
     <h1 class="serif">알림을 열면<br>오늘의 카드가<br>기다리고 있어요</h1>
-    <p class="lead">아침마다 정한 시간에 알림이 오면, 앱을 열지 않고도 카드 한 장을 뒤집어요. 궁금한 게 생기면 딥에게 묻고, 둘이 함께 카드를 고르고, 사주방에서 내 흐름도 읽어요.</p>
+    <p class="lead">매일 정한 시간, 알림에서 카드 한 장을 뒤집어요.</p>
     <div class="btns"><a class="btn dark" href="https://play.google.com/store/apps/details?id=com.daisytarot.app"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Google Play에서 받기</a>
       <span class="btn ghost" aria-disabled="true"><svg width="18" height="20" viewBox="0 0 18 22" aria-hidden="true"><rect x="1.5" y="1" width="15" height="20" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 17.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>App Store <span class="tag">출시 예정</span></span></div>
-    <dl class="facts"><div><dt>덱</dt><dd class='serif'>메이저 아르카나 22장</dd></div><div><dt>언어</dt><dd class='serif'>한국어 · English · Español</dd></div><div><dt>오늘의 카드</dt><dd class='serif'>로그인 없이 무료</dd></div><div><dt>플랫폼</dt><dd class='serif'>Android · iOS 출시 예정</dd></div></dl>
+    <span class="meta">무료 · 로그인 없이 바로 · 한국어 · English · Español</span>
   </div>
-  <div class="col sky" role="img" aria-label="마법사 — 마음먹은 걸 해내는 날">
-    <div style="position:absolute;left:50%;top:56px;width:250px;transform:translateX(-50%);background:#15111F;border-radius:40px;padding:9px;box-shadow:0 30px 60px rgba(50,30,100,.35)">
-      <div style="border-radius:32px;overflow:hidden;background:#FBF8FF;height:500px;display:flex;flex-direction:column;align-items:center;padding:26px 18px 0;gap:10px;text-align:center">
-        <span style="font-size:11px;color:#7A7088">12월 10일 목요일</span>
-        <img src="assets/card_01.webp" alt="" width="170" height="283" style="width:170px;height:283px;object-fit:cover;border-radius:12px;box-shadow:0 10px 22px rgba(60,40,120,.22)">
-        <span style="font-size:12px;color:#7A7088;margin-top:4px">마법사</span><strong class="serif" style="font-size:17px">마음먹은 걸 해내는 날</strong>
-      </div>
-    </div>
-    <div style="position:absolute;left:6%;top:26px;width:300px;max-width:88%;background:rgba(255,255,255,.94);border-radius:22px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start;box-shadow:0 14px 34px rgba(50,30,100,.2)">
-      <svg width="34" height="34" viewBox="14 14 80 80" aria-hidden="true" style="flex:none"><rect x="14" y="14" width="80" height="80" rx="22" fill="url(#dt-tile)"/><g fill="#fff"><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(0 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(45 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(90 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(135 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(180 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(225 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(270 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(315 54 54)"/></g><circle cx="54" cy="54" r="7.5" fill="url(#dt-core)"/></svg><div style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-size:12px;color:#7A7088">데이지타로 · 오전 8:00</span><strong style="font-size:14px">오늘의 카드가 도착했어요</strong><span style="font-size:13px;color:#4E4660">탭해서 한 장 뒤집기</span></div>
-    </div>
-    <div style="position:absolute;right:5%;bottom:34px;width:176px;background:rgba(35,28,51,.9);color:#fff;border-radius:26px;padding:14px;display:flex;gap:12px;align-items:center;box-shadow:0 14px 34px rgba(30,20,60,.3)">
-      <img src="assets/card_back.webp" alt="" width="44" height="73" style="width:44px;height:73px;object-fit:cover;border-radius:6px">
-      <div style="display:flex;flex-direction:column;gap:3px"><span style="font-size:11px;color:#C9BFE6">홈 화면 위젯</span><strong style="font-size:13px;line-height:1.35">눌러서<br>오늘의 한 장</strong></div>
-    </div>
-  </div>
-</section>
-<div class="w"><div style="border-top:1px solid #ECE6F5"></div></div>
-
-<section id="today" class="w row" style="padding-top:88px;padding-bottom:88px">
-  <div class="col" style="background:#fff;border:1px solid #E8E0D2;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:18px;box-shadow:0 24px 48px -28px rgba(60,40,90,.25)">
-    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap"><span class="latin" style="font-size:22px;color:#8E7BD6">I · The Magician</span><span style="font-size:13px;color:#7A7088">앱 속 실제 풀이 화면</span></div>
-    <div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:14px;color:#7A7088">마법사</span><strong class="serif" style="font-size:30px;line-height:1.3">마음먹은 걸 해내는 날</strong></div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap"><span style="background:#F1ECFB;color:#4B32A8;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px">의지</span><span style="background:#F1ECFB;color:#4B32A8;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px">기술</span><span style="background:#F1ECFB;color:#4B32A8;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px">실현</span></div>
-    <dl style="margin:0;display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px 12px;font-size:15px;line-height:1.65;border-top:1px dashed #E3DACB;padding-top:18px"><dt style="color:#4B32A8;font-weight:700">연애</dt><dd style="margin:0;color:#3D3550">솔직한 대화와 적극적인 표현이 관계에 생기를 더하고, 새로운 인연도 자연스럽게 끌어올 수 있습니다.</dd><dt style="color:#4B32A8;font-weight:700">일</dt><dd style="margin:0;color:#3D3550">아이디어를 구체적인 계획으로 바꾸고 직접 실행하면 좋은 결과를 얻기 쉽습니다.</dd><dt style="color:#4B32A8;font-weight:700">금전</dt><dd style="margin:0;color:#3D3550">가진 기술이나 재능이 수입으로 이어질 수 있으니, 아이디어를 구체적인 숫자로 적어 보세요.</dd></dl>
-  </div>
-  <div class="col" style="display:flex;flex-direction:column;gap:22px">
-    <span class="latin kicker">01 — TODAY</span><h2 class="serif">하루를 여는 한 장,<br>짧고 다정하게</h2>
-    <p class="lead" style="font-size:17px">카드 한 장과 오늘의 한 줄, 그리고 연애·일·금전 세 갈래 풀이. 출근길 신호 하나 기다리는 동안 다 읽을 수 있는 길이예요.</p>
-    <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;font-size:16px;line-height:1.6"><li style="display:flex;gap:12px"><span style="color:#C9A24A">✦</span><span><strong>알림 시간은 내 마음대로.</strong> 매일 그 시간에 카드가 도착해요.</span></li><li style="display:flex;gap:12px"><span style="color:#C9A24A">✦</span><span><strong>홈 화면 위젯 두 가지 크기.</strong> 누르면 그 자리에서 뒤집혀요.</span></li><li style="display:flex;gap:12px"><span style="color:#C9A24A">✦</span><span><strong>기록 탭에 차곡차곡.</strong> 지난 카드를 다시 보고, 그림으로 공유해요.</span></li></ul>
+  <div class="col cards" role="img" aria-label="I · 마법사 — 마음먹은 걸 해내는 날">
+    <img class="back" src="assets/card_back.webp" alt="">
+    <img class="front" src="assets/card_01.webp" alt="">
   </div>
 </section>
 
-<section id="rooms" class="band"><div class="w" style="display:flex;flex-direction:column;gap:64px">
-  <div class="row" style="gap:40px;align-items:flex-end;justify-content:space-between">
-    <div class="col" style="display:flex;flex-direction:column;gap:16px"><span class="latin kicker">02 — TELEPORT</span><h2 class="serif">별길을 따라<br>세 곳의 방으로</h2></div>
-    <p class="lead col" style="font-size:17px;flex-basis:360px">텔레포트 탭에서 원을 돌려 갈 곳을 골라요. 방마다 주인이 따로 있고, 분위기도 풀이 방식도 달라요.</p>
+<section id="today" class="w row" style="border-top:1px solid #ECE6F5">
+  <div class="col" style="display:flex;flex-direction:column;gap:16px">
+    <h2 class="serif">하루를 여는 한 장</h2><p class="lead">카드 한 장과 오늘의 한 줄. 신호 하나 기다리는 동안 다 읽어요.</p>
   </div>
-  <div class="rooms"><article style="display:flex;flex-direction:column;gap:18px"><div class="shot" style="background:#1B1430"><img src="assets/scr_deep.webp" alt="딥 타로 화면" style="border-color:#0E0A18" loading="lazy" width="230" height="495"></div><div style="display:flex;align-items:baseline;gap:10px"><span class="latin" style="font-size:20px;color:#8E7BD6">Deep</span><h3 style="margin:0;font-size:22px">딥 타로</h3></div><blockquote class="serif" style="border-color:#8E7BD6">“어서 와요. 오늘은 어떤 마음으로 왔어요? 궁금한 걸 편하게 말해 줘요.”</blockquote><p style="margin:0;font-size:15px;line-height:1.7;color:#4E4660">질문 하나에 카드 세 장. 연애·일·진로·인간관계·오늘 하루 중에 고르거나 직접 적고, 말로 물어도 돼요. 딥이 풀이를 목소리로 읽어 줘요.</p></article><article style="display:flex;flex-direction:column;gap:18px"><div class="shot" style="background:#E6F3EA"><img src="assets/scr_pair.webp" alt="페어 타로 화면" style="border-color:#15111F" loading="lazy" width="230" height="495"></div><div style="display:flex;align-items:baseline;gap:10px"><span class="latin" style="font-size:20px;color:#4E9A72">Pair</span><h3 style="margin:0;font-size:22px">페어 타로</h3></div><blockquote class="serif" style="border-color:#4E9A72">“함께 볼 사람과 카드를 골라 볼까요?”</blockquote><p style="margin:0;font-size:15px;line-height:1.7;color:#4E4660">연애 또는 우정. 한 폰을 건네며 번갈아 고르거나, 각자 폰으로 연결해 따로 골라요. 서로의 마음·시선·바람을 여섯 장으로 맞춰 봐요.</p></article><article style="display:flex;flex-direction:column;gap:18px"><div class="shot" style="background:#F1E7D4"><img src="assets/scr_saju.webp" alt="사주방 화면" style="border-color:#2B2320" loading="lazy" width="230" height="495"></div><div style="display:flex;align-items:baseline;gap:10px"><span class="latin" style="font-size:20px;color:#A8322A">Saju</span><h3 style="margin:0;font-size:22px">사주방</h3></div><blockquote class="serif" style="border-color:#A8322A">“산사에 잘 오셨어요. 태어난 때에 담긴 여덟 글자를 붓으로 풀어 드릴게요.”</blockquote><p style="margin:0;font-size:15px;line-height:1.7;color:#4E4660">평생 사주, 오늘의 사주, 신년운세. 양력·음력·윤달을 모두 받고, 태어난 곳의 경도로 시각을 보정해 명식을 세워요. 평생과 오늘은 처음 한 번 무료.</p></article></div>
-</div></section>
-
-<section id="decks" class="w row" style="padding-top:88px;padding-bottom:88px">
-  <div class="col" style="flex-basis:380px;display:flex;flex-direction:column;gap:18px"><span class="latin kicker">03 — DECKS</span><h2 class="serif">같은 카드,<br>다른 그림</h2><p class="lead" style="font-size:17px">상점에서 덱을 바꾸면 오늘의 카드부터 위젯, 기록, 공유 이미지까지 한꺼번에 바뀌어요. 22장을 한 장씩 새로 그린 덱이에요.</p></div>
-  <div class="col" style="flex-basis:560px;display:flex;gap:20px;justify-content:center;flex-wrap:wrap"><figure style="margin:0;display:flex;flex-direction:column;gap:12px;transform:rotate(-3deg)"><img src="assets/card_01.webp" alt="데이지 클래식의 마법사" loading="lazy" width="168" height="280" style="width:168px;height:280px;object-fit:cover;border-radius:12px;box-shadow:0 16px 30px -10px rgba(60,40,90,.35)"><figcaption style="font-size:14px;color:#4E4660;text-align:center">데이지 클래식 <span style="color:#9A8FA8">· 기본</span></figcaption></figure><figure style="margin:0;display:flex;flex-direction:column;gap:12px;transform:translateY(12px)"><img src="assets/deck_gold.webp" alt="흑금 덱의 마법사" loading="lazy" width="168" height="280" style="width:168px;height:280px;object-fit:cover;border-radius:12px;box-shadow:0 16px 30px -10px rgba(60,40,90,.35)"><figcaption style="font-size:14px;color:#4E4660;text-align:center">흑금 덱 <span style="color:#9A8FA8">· 300P</span></figcaption></figure><figure style="margin:0;display:flex;flex-direction:column;gap:12px;transform:rotate(3deg)"><img src="assets/deck_cat.webp" alt="고양이 타로 덱의 마법사" loading="lazy" width="168" height="280" style="width:168px;height:280px;object-fit:cover;border-radius:12px;box-shadow:0 16px 30px -10px rgba(60,40,90,.35)"><figcaption style="font-size:14px;color:#4E4660;text-align:center">고양이 타로 덱 <span style="color:#9A8FA8">· 300P</span></figcaption></figure></div>
+  <div class="col" style="border:1px solid #E8E0D2;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:10px">
+    <span class="meta">I · 마법사</span><strong class="serif" style="font-size:28px;line-height:1.3">마음먹은 걸 해내는 날</strong>
+    <p style="margin:6px 0 0;font-size:16px;line-height:1.7;color:#3D3550">필요한 건 이미 손에 있어요. 미뤄 둔 일 하나를 오늘 직접 시작해 보세요.</p>
+  </div>
 </section>
 
-<section id="start" class="w" style="padding-bottom:88px">
-  <div style="background:#231C33;color:#fff;border-radius:36px;padding:56px 44px;display:flex;flex-wrap:wrap;gap:48px;position:relative;overflow:hidden">
-    <img src="assets/card_back.webp" alt="" style="position:absolute;right:-40px;top:-30px;width:220px;height:367px;object-fit:cover;border-radius:16px;transform:rotate(14deg);opacity:.18">
-    <div class="col" style="flex-basis:340px;display:flex;flex-direction:column;gap:16px;position:relative">
-      <span class="latin kicker" style="color:#B9AEDB">04 — START</span><h2 class="serif">설치하고 1분,<br>첫 카드를 뒤집어요</h2>
-      <div class="btns" style="margin-top:10px"><a class="btn" style="background:#F2C94C;color:#231C33" href="https://play.google.com/store/apps/details?id=com.daisytarot.app"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Google Play에서 받기</a>
+<section id="rooms" class="w" style="display:flex;flex-direction:column;gap:48px;border-top:1px solid #ECE6F5">
+  <h2 class="serif">궁금한 게 생기면, 방으로</h2>
+  <div class="rooms"><article style="display:flex;flex-direction:column;gap:14px"><div class="shot" style="background:#1B1430"><img src="assets/scr_deep.webp" alt="딥 타로 화면" style="border-color:#0E0A18" loading="lazy" width="220" height="473"></div><h3 style="margin:0;font-size:20px">딥 타로</h3><p class="serif" style="margin:0;font-size:16px;line-height:1.6;color:#3D3550;padding-left:12px;border-left:2px solid #8E7BD6">“어서 와요. 오늘은 어떤 마음으로 왔어요?”</p></article><article style="display:flex;flex-direction:column;gap:14px"><div class="shot" style="background:#E6F3EA"><img src="assets/scr_pair.webp" alt="페어 타로 화면" style="border-color:#15111F" loading="lazy" width="220" height="473"></div><h3 style="margin:0;font-size:20px">페어 타로</h3><p class="serif" style="margin:0;font-size:16px;line-height:1.6;color:#3D3550;padding-left:12px;border-left:2px solid #4E9A72">“함께 볼 사람과 카드를 골라 볼까요?”</p></article><article style="display:flex;flex-direction:column;gap:14px"><div class="shot" style="background:#F1E7D4"><img src="assets/scr_saju.webp" alt="사주방 화면" style="border-color:#2B2320" loading="lazy" width="220" height="473"></div><h3 style="margin:0;font-size:20px">사주방</h3><p class="serif" style="margin:0;font-size:16px;line-height:1.6;color:#3D3550;padding-left:12px;border-left:2px solid #A8322A">“태어난 때에 담긴 여덟 글자를 붓으로 풀어 드릴게요.”</p></article></div>
+</section>
+
+<section id="decks" class="w" style="display:flex;flex-direction:column;gap:48px;border-top:1px solid #ECE6F5">
+  <h2 class="serif">같은 카드, 다른 그림</h2>
+  <div style="display:flex;gap:28px;justify-content:center;flex-wrap:wrap"><figure style="margin:0;display:flex;flex-direction:column;gap:12px"><img src="assets/card_01.webp" alt="데이지 클래식의 마법사" loading="lazy" width="180" height="300" style="width:180px;height:300px;object-fit:cover;border-radius:12px;box-shadow:0 16px 30px -12px rgba(60,40,90,.35)"><figcaption style="font-size:14px;color:#4E4660;text-align:center">데이지 클래식 <span style="color:#9A8FA8">· 기본</span></figcaption></figure><figure style="margin:0;display:flex;flex-direction:column;gap:12px"><img src="assets/deck_gold.webp" alt="흑금 덱의 마법사" loading="lazy" width="180" height="300" style="width:180px;height:300px;object-fit:cover;border-radius:12px;box-shadow:0 16px 30px -12px rgba(60,40,90,.35)"><figcaption style="font-size:14px;color:#4E4660;text-align:center">흑금 덱 <span style="color:#9A8FA8">· 300P</span></figcaption></figure><figure style="margin:0;display:flex;flex-direction:column;gap:12px"><img src="assets/deck_cat.webp" alt="고양이 타로 덱의 마법사" loading="lazy" width="180" height="300" style="width:180px;height:300px;object-fit:cover;border-radius:12px;box-shadow:0 16px 30px -12px rgba(60,40,90,.35)"><figcaption style="font-size:14px;color:#4E4660;text-align:center">고양이 타로 덱 <span style="color:#9A8FA8">· 300P</span></figcaption></figure></div>
+</section>
+
+<section id="start" class="w" style="padding-top:0">
+  <div style="background:#231C33;color:#fff;border-radius:32px;padding:56px 44px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <h2 class="serif">설치하고 1분,<br>첫 카드를 뒤집어요</h2>
+      <div class="btns"><a class="btn" style="background:#F2C94C;color:#231C33" href="https://play.google.com/store/apps/details?id=com.daisytarot.app"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Google Play에서 받기</a>
         <span class="btn" aria-disabled="true" style="color:#fff;border:1px solid rgba(255,255,255,.35)"><svg width="18" height="20" viewBox="0 0 18 22" aria-hidden="true"><rect x="1.5" y="1" width="15" height="20" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 17.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>App Store <span class="tag" style="color:#231C33;background:#D9D1EE">출시 예정</span></span></div>
-      <span style="font-size:14px;color:#B9B0D1">Android 8.0 이상 · iPhone 버전은 곧 App Store에서 만나요</span>
+      <span style="font-size:14px;color:#B9B0D1">Android 8.0 이상 · iPhone은 곧 App Store에서</span>
     </div>
-    <ol class="col" style="flex-basis:420px;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;position:relative"><li style="display:flex;gap:20px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.12);"><span class="latin" style="font-size:34px;line-height:1;color:#F2C94C;width:28px">1</span><div style="display:flex;flex-direction:column;gap:4px"><strong style="font-size:18px">앱 받기</strong><span style="font-size:15px;line-height:1.65;color:#D9D1EE">Google Play에서 ‘데이지타로’를 검색해요.</span></div></li><li style="display:flex;gap:20px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.12);"><span class="latin" style="font-size:34px;line-height:1;color:#F2C94C;width:28px">2</span><div style="display:flex;flex-direction:column;gap:4px"><strong style="font-size:18px">알림 시간 정하기</strong><span style="font-size:15px;line-height:1.65;color:#D9D1EE">알림을 허용하고 시간을 고르면, 매일 그 시간에 카드가 와요. 위젯도 함께 올려 두세요.</span></div></li><li style="display:flex;gap:20px;padding:18px 0;"><span class="latin" style="font-size:34px;line-height:1;color:#F2C94C;width:28px">3</span><div style="display:flex;flex-direction:column;gap:4px"><strong style="font-size:18px">첫 카드 뒤집기</strong><span style="font-size:15px;line-height:1.65;color:#D9D1EE">오늘의 카드는 로그인 없이 바로. 기록과 방 입장은 Google 로그인 후에 이어서 할 수 있어요.</span></div></li></ol>
+    <ol style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px"><li style="display:flex;gap:16px;align-items:baseline;font-size:18px"><span style="color:#F2C94C;font-weight:700">1</span>앱 받기</li><li style="display:flex;gap:16px;align-items:baseline;font-size:18px"><span style="color:#F2C94C;font-weight:700">2</span>알림 시간 정하기</li><li style="display:flex;gap:16px;align-items:baseline;font-size:18px"><span style="color:#F2C94C;font-weight:700">3</span>첫 카드 뒤집기</li></ol>
   </div>
 </section>
 </main>
-<footer class="w" style="padding-top:28px;padding-bottom:48px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;font-size:14px;color:#6B6280;border-top:1px solid #E3DACB">
-  <span class="serif">© 2026 데이지타로 · 하루 한 장의 작은 위로</span>
-  <nav style="display:flex;gap:22px;flex-wrap:wrap"><a href="privacy.html">개인정보처리방침</a><a href="delete-account.html">계정 삭제 안내</a></nav>
+<footer class="w" style="padding-top:28px;padding-bottom:48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:14px;color:#6B6280">
+  <span>© 2026 데이지타로</span>
+  <nav style="display:flex;gap:22px"><a href="privacy.html">개인정보처리방침</a><a href="delete-account.html">계정 삭제 안내</a></nav>
 </footer>
 </body>
 </html>

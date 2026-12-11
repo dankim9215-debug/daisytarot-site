@@ -7,61 +7,77 @@
 <meta name="description" content="Today's tarot card, delivered by notification at the time you pick. Deep Tarot, Pair Tarot and the Saju room too.">
 <meta property="og:title" content="Daisy Tarot — one card a day"><meta property="og:description" content="Today's tarot card, delivered by notification at the time you pick. Deep Tarot, Pair Tarot and the Saju room too.">
 <meta property="og:image" content="https://daisytarot.app/assets/card_01.webp"><meta property="og:type" content="website">
+<meta name="theme-color" content="#5B3FC4">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="ko" href="https://daisytarot.app/"><link rel="alternate" hreflang="en" href="https://daisytarot.app/en/"><link rel="alternate" hreflang="es" href="https://daisytarot.app/es/"><link rel="alternate" hreflang="x-default" href="https://daisytarot.app/en/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-<style>:root{--ink:#2A2530;--soft:#5E5866;--line:#E4DDD2;--paper:#FBF8F2}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 'Noto Sans KR',system-ui,sans-serif}
-a{color:inherit}.w{max-width:880px;margin:0 auto;padding:0 24px}.serif{font-family:'Gowun Batang',serif}
-header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px;font-size:15px}
-header nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap;color:var(--soft)}header nav a{text-decoration:none}
-.brand{font-weight:700;text-decoration:none;display:flex;gap:10px;align-items:center}.brand img{width:28px;height:28px;border-radius:8px}
-.langs{display:flex;gap:10px;font-size:13px}.langs a[aria-current]{color:var(--ink);font-weight:700;text-decoration:underline}
-h1{font-size:44px;line-height:1.3;margin:0 0 20px;letter-spacing:-.02em}h2{font-size:26px;line-height:1.4;margin:0 0 20px}
-section{padding:64px 0;border-top:1px solid var(--line)}
-.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding:24px 0 72px;border:0}
-.hero p{margin:0 0 28px;color:var(--soft);font-size:17px}
-.play{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:14px 22px;border-radius:10px;font-weight:700}
-.small{font-size:14px;color:var(--soft);margin-top:14px}
-.hero figure{margin:0}.hero video{width:100%;height:auto;max-width:300px;border-radius:14px;display:block;margin-left:auto}
-figcaption{font-size:13px;color:var(--soft);margin-top:10px;text-align:right}
-.note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px 36px}.note p{margin:0 0 14px}.note p:last-child{margin:0}
-.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.shots img{width:100%;height:auto;aspect-ratio:9/19;object-fit:cover;object-position:top;border-radius:16px;border:1px solid var(--line);display:block}
-.shots h3{font-size:17px;margin:14px 0 4px}.shots p{margin:0;font-size:15px;color:var(--soft)}
-dl{margin:0}dt{font-weight:700;margin-top:26px}dt:first-child{margin-top:0}dd{margin:6px 0 0;color:var(--soft)}
-.log{list-style:none;margin:0;padding:0}.log li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
-.log b{font-variant-numeric:tabular-nums}.log span{color:var(--soft)}
-footer{padding-top:40px;padding-bottom:56px;font-size:14px;color:var(--soft);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-footer nav{display:flex;gap:18px}
-@media (max-width:700px){h1{font-size:32px}.hero{grid-template-columns:1fr;gap:32px}.hero video{margin:0 auto;max-width:240px}figcaption{text-align:center}
-.shots{grid-template-columns:1fr 1fr}.log li{grid-template-columns:1fr;gap:2px}.note{padding:26px 22px}header nav .sec{display:none}}</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>:root{--ink:#1E1A26;--soft:#5E5866;--line:#E7E0D6;--paper:#FBF8F2;--violet:#5B3FC4;--night:#1A1430;--gold:#F2C94C;--cream:#F4EEE4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 'Noto Sans KR',system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}.w{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+h1,h2{font-weight:900;letter-spacing:-.04em;margin:0}
+.hero{background:var(--violet);color:#fff;overflow:hidden}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px;font-size:15px}
+header nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap;color:rgba(255,255,255,.8)}header nav a{text-decoration:none}header nav a:hover{color:#fff}
+.brand{font-weight:700;text-decoration:none;display:flex;gap:10px;align-items:center;font-size:17px}.brand img{width:30px;height:30px;border-radius:9px}
+.langs{display:flex;gap:10px;font-size:13px;padding-left:14px;border-left:1px solid rgba(255,255,255,.3)}.langs a[aria-current]{color:#fff;font-weight:700;text-decoration:underline}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero .split{min-height:600px;padding-top:24px}
+h1{font-size:84px;line-height:1.05}
+.hero p{margin:28px 0 36px;font-size:19px;color:rgba(255,255,255,.88);max-width:28em}
+.play{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;text-decoration:none;padding:12px 22px 12px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.35)}
+.play svg{flex:none}.play span{display:flex;flex-direction:column;line-height:1.2;font-size:19px;font-weight:700}.play small{font-size:11px;font-weight:400;opacity:.85}
+.small{font-size:14px;color:rgba(255,255,255,.72);margin-top:18px}
+.stage{position:relative;align-self:end;height:620px}
+.device{position:absolute;width:320px;padding:11px;border-radius:52px;background:#0E0B16;box-shadow:inset 0 0 0 2px #2B2638,0 60px 90px -30px rgba(10,5,40,.75)}
+.device video,.device img{display:block;width:100%;height:auto;border-radius:42px}
+.hero .device{left:12%;top:40px;transform:perspective(1800px) rotateY(-20deg) rotateX(8deg) rotate(10deg)}
+.block{overflow:hidden}.block .split{min-height:560px}
+.block h2{font-size:60px;line-height:1.12}.block p{margin:24px 0 0;font-size:19px;max-width:24em}
+.block .stage{height:520px}.block .device{width:290px;left:50%;top:70px;transform:translateX(-50%) rotate(-7deg)}
+.block.flip .device{transform:translateX(-50%) rotate(7deg)}.block.flip .split > div:first-child{order:2}
+.cream{background:var(--cream)}.night{background:var(--night);color:#fff}.night p{color:rgba(255,255,255,.82)}.gold{background:var(--gold)}
+.cap{font-size:13px;color:rgba(255,255,255,.7);margin-top:14px}
+section.more{padding-top:96px;padding-bottom:96px}
+h2.sm{font-size:36px;margin-bottom:28px}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.faq div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 26px}
+.faq h3{margin:0 0 8px;font-size:17px}.faq p{margin:0;color:var(--soft);font-size:15px}.faq a{color:var(--violet)}
+.log{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid #D9CEF5}
+.log li{position:relative;padding:4px 0 26px}
+.log li:before{content:"";position:absolute;left:-33px;top:11px;width:12px;height:12px;border-radius:50%;background:var(--violet);box-shadow:0 0 0 4px #EEE8FD}
+.log b{display:block;font-variant-numeric:tabular-nums;font-size:15px}.log span{color:var(--soft)}
+footer{background:var(--night);color:rgba(255,255,255,.72);font-size:14px}
+footer .w{padding-top:36px;padding-bottom:48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}footer nav{display:flex;gap:18px}
+@media (max-width:860px){h1{font-size:52px}.block h2{font-size:40px}.split{grid-template-columns:1fr;gap:12px}
+.hero .split{padding-top:8px}.hero .stage{height:470px}.hero .device{width:250px;left:50%;top:30px;transform:translateX(-50%) perspective(1800px) rotateY(-16deg) rotate(8deg)}
+.block .split{padding-top:72px}.block .stage{height:420px}.block .device{width:240px;top:40px}.block.flip .split > div:first-child{order:0}
+.faq{grid-template-columns:1fr}section.more{padding-top:64px;padding-bottom:64px}header nav .sec{display:none}}</style>
 </head>
 <body>
+<div class="hero" id="top">
 <header class="w">
   <a class="brand" href="#top"><img src="../assets/icon.png" alt="">Daisy Tarot</a>
-  <nav aria-label="Daisy Tarot"><a class="sec" href="#screens">Screens</a><a class="sec" href="#faq">FAQ</a><a class="sec" href="#log">Updates</a><a href="mailto:daisytarot.help@gmail.com">Contact</a>
+  <nav aria-label="Daisy Tarot"><a class="sec" href="#rooms">Screens</a><a class="sec" href="#faq">FAQ</a><a class="sec" href="#log">Updates</a><a href="mailto:daisytarot.help@gmail.com">Contact</a>
     <span class="langs" role="group" aria-label="Language"><a href="../" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('dt-lang','ko')}catch(e){}">한국어</a><a href="../en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dt-lang','en')}catch(e){}" aria-current="true">English</a><a href="../es/" hreflang="es" lang="es" onclick="try{localStorage.setItem('dt-lang','es')}catch(e){}">Español</a></span></nav>
 </header>
-<main class="w" id="top">
-<div class="hero">
+<div class="w split">
   <div>
-    <h1 class="serif">One card a day,<br>by notification</h1>
+    <h1>One card a day.<br>Daisy Tarot.</h1>
     <p>When the alert arrives at the time you picked, flip one card. Today's card is free and needs no sign-in. On days with more on your mind, step into Deep Tarot or the Saju room.</p>
-    <a class="play" href="https://play.google.com/store/apps/details?id=com.daisytarot.app">Get it on Google Play</a>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.daisytarot.app"><svg width="26" height="28" viewBox="0 0 24 26" aria-hidden="true"><path d="M3 2.5v21l17-10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span><small>GET IT ON</small>Google Play</span></a>
     <div class="small">Android 8.0 or later · 한국어, English, Español · an iPhone version is in the works</div>
   </div>
-  <figure><video src="../assets/tour.mp4" poster="../assets/tour_poster.jpg" width="540" height="1200" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of the app: drawing today's card, then Teleport, Deep Tarot, the Answer Library and the shop"></video><figcaption>A real screen recording of the app (Korean) · no sound</figcaption></figure>
+  <div class="stage"><div class="device"><img src="../assets/shot_today.jpg" alt="Flip it right from the alert" width="540" height="1200"></div></div>
 </div>
-<section><div class="note"><h2 class="serif">About Daisy Tarot</h2><p>Daisy Tarot sends you one tarot card a day, by notification, at the time you choose. The card art, rooms and screens were all made for this app.</p><p>Readings are written by AI (Anthropic's Claude). Only what a reading needs, such as the card names, your question and nickname, is sent, and none of it is used for ads.</p><p>Questions or problems? Write to us from Settings › Help in the app, or by email.</p><p><a href="mailto:daisytarot.help@gmail.com">daisytarot.help@gmail.com</a></p></div></section>
-<section id="screens"><h2 class="serif">Real screens from the app</h2><div class="shots"><div><img src="../assets/scr_deep.webp" alt="Deep Tarot" loading="lazy" width="540" height="1205"><h3>Deep Tarot</h3><p>Lay out several cards for one question and get a longer reading.</p></div><div><img src="../assets/scr_pair.webp" alt="Pair Tarot" loading="lazy" width="540" height="1205"><h3>Pair Tarot</h3><p>Two people each pick cards and get the result together.</p></div><div><img src="../assets/scr_saju.webp" alt="Saju room" loading="lazy" width="540" height="1205"><h3>Saju room</h3><p>Your Four Pillars chart, worked out from your birth time and read for you. The first reading is free.</p></div></div></section>
-<section id="faq"><h2 class="serif">Questions</h2><dl><dt>Is it really free?</dt><dd>Today's card is free. Rooms like Deep Tarot and the Saju room, and new deck art, use points. You can buy points in the app or earn them by voting in your journal.</dd><dt>Does it use AI?</dt><dd>Yes. Readings are written by Anthropic's Claude. Only what a reading needs, such as card names, your question and nickname, is sent.</dd><dt>Where is my data kept?</dt><dd>When you sign in, your records are stored on Supabase so you can see them on other devices. The details are in the <a href="../privacy.html">privacy policy</a>.</dd><dt>What if I want to stop?</dt><dd>Settings › Delete account in the app deletes your account and records right away. If you already removed the app, <a href="../delete-account.html">request deletion here</a>.</dd></dl></section>
-<section id="log"><h2 class="serif">Updates</h2><ul class="log"><li><b>0.1.1 · Dec 11, 2026</b><span>Answer Library and Star Room skins, the spicy answer book, tidier shop tabs, Teleport and sign-out fixes</span></li><li><b>0.1.0 · Dec 2026</b><span>First release: Daily Tarot, Deep Tarot, Pair Tarot, Saju room, Star Room, the Answer Library, journal, shop, widgets</span></li></ul></section>
+</div>
+<main id="rooms"><section class="block cream"><div class="w split"><div><h2>Flip it right<br>from the alert</h2><p>One card when the alert arrives at your time. The reading takes a minute.</p></div><div class="stage"><div class="device"><video src="../assets/tour.mp4" poster="../assets/tour_poster.jpg" width="540" height="1200" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of the app: drawing today's card, then Teleport, Deep Tarot, the Answer Library and the shop"></video></div></div></div></section><section class="block night flip"><div class="w split"><div><h2>Bigger questions<br>get a room</h2><p>Deep Tarot, Pair Tarot, the Saju room, the Star Room and the Answer Library. Pick the room that fits your question.</p></div><div class="stage"><div class="device"><img src="../assets/shot_rooms.jpg" alt="Bigger questions get a room" loading="lazy" width="540" height="1200"></div></div></div></section><section class="block gold"><div class="w split"><div><h2>Saju, stars<br>and more</h2><p>Your lifetime saju, today's saju, the 2027 year ahead, your star sign and the answer book. There's more than tarot.</p></div><div class="stage"><div class="device"><img src="../assets/scr_saju.webp" alt="Saju, stars and more" loading="lazy" width="540" height="1200"></div></div></div></section>
+<section class="w more" id="faq"><h2 class="sm">Questions</h2><div class="faq"><div><h3>Is it really free?</h3><p>Today's card is free. Rooms like Deep Tarot and the Saju room, and new deck art, use points. You can buy points in the app or earn them by voting in your journal.</p></div><div><h3>Does it use AI?</h3><p>Yes. Readings are written by Anthropic's Claude. Only what a reading needs, such as card names, your question and nickname, is sent.</p></div><div><h3>Where is my data kept?</h3><p>When you sign in, your records are stored on Supabase so you can see them on other devices. The details are in the <a href="../privacy.html">privacy policy</a>.</p></div><div><h3>What if I want to stop?</h3><p>Settings › Delete account in the app deletes your account and records right away. If you already removed the app, <a href="../delete-account.html">request deletion here</a>.</p></div></div></section>
+<section class="w more" id="log" style="padding-top:0"><h2 class="sm">Updates</h2><ul class="log"><li><b>0.1.1 · Dec 11, 2026</b><span>Answer Library and Star Room skins, the spicy answer book, tidier shop tabs, Teleport and sign-out fixes</span></li><li><b>0.1.0 · Dec 2026</b><span>First release: Daily Tarot, Deep Tarot, Pair Tarot, Saju room, Star Room, the Answer Library, journal, shop, widgets</span></li></ul></section>
 </main>
-<footer class="w">
+<footer><div class="w">
   <span>Run by Daisy Tarot · <a href="mailto:daisytarot.help@gmail.com">daisytarot.help@gmail.com</a></span>
   <nav><a href="../privacy.html">Privacy policy</a><a href="../delete-account.html">Delete your account</a></nav>
-</footer>
+</div></footer>
 </body>
 </html>

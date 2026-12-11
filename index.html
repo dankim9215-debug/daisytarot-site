@@ -7,63 +7,79 @@
 <meta name="description" content="정한 시간에 알림으로 받는 오늘의 타로 카드. 딥 타로, 페어 타로, 사주방도 있어요.">
 <meta property="og:title" content="데이지타로 — 하루에 카드 한 장"><meta property="og:description" content="정한 시간에 알림으로 받는 오늘의 타로 카드. 딥 타로, 페어 타로, 사주방도 있어요.">
 <meta property="og:image" content="https://daisytarot.app/assets/card_01.webp"><meta property="og:type" content="website">
+<meta name="theme-color" content="#5B3FC4">
 <link rel="icon" href="assets/icon.png"><link rel="alternate" hreflang="ko" href="https://daisytarot.app/"><link rel="alternate" hreflang="en" href="https://daisytarot.app/en/"><link rel="alternate" hreflang="es" href="https://daisytarot.app/es/"><link rel="alternate" hreflang="x-default" href="https://daisytarot.app/en/">
 <script>(function(){try{var k=localStorage.getItem('dt-lang');if(k){if(k!=='ko')location.replace(k+'/');return}
 var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();
 if(l.indexOf('ko')===0)return;location.replace(l.indexOf('es')===0?'es/':'en/')}catch(e){}})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-<style>:root{--ink:#2A2530;--soft:#5E5866;--line:#E4DDD2;--paper:#FBF8F2}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 'Noto Sans KR',system-ui,sans-serif}
-a{color:inherit}.w{max-width:880px;margin:0 auto;padding:0 24px}.serif{font-family:'Gowun Batang',serif}
-header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px;font-size:15px}
-header nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap;color:var(--soft)}header nav a{text-decoration:none}
-.brand{font-weight:700;text-decoration:none;display:flex;gap:10px;align-items:center}.brand img{width:28px;height:28px;border-radius:8px}
-.langs{display:flex;gap:10px;font-size:13px}.langs a[aria-current]{color:var(--ink);font-weight:700;text-decoration:underline}
-h1{font-size:44px;line-height:1.3;margin:0 0 20px;letter-spacing:-.02em}h2{font-size:26px;line-height:1.4;margin:0 0 20px}
-section{padding:64px 0;border-top:1px solid var(--line)}
-.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding:24px 0 72px;border:0}
-.hero p{margin:0 0 28px;color:var(--soft);font-size:17px}
-.play{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:14px 22px;border-radius:10px;font-weight:700}
-.small{font-size:14px;color:var(--soft);margin-top:14px}
-.hero figure{margin:0}.hero video{width:100%;height:auto;max-width:300px;border-radius:14px;display:block;margin-left:auto}
-figcaption{font-size:13px;color:var(--soft);margin-top:10px;text-align:right}
-.note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px 36px}.note p{margin:0 0 14px}.note p:last-child{margin:0}
-.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.shots img{width:100%;height:auto;aspect-ratio:9/19;object-fit:cover;object-position:top;border-radius:16px;border:1px solid var(--line);display:block}
-.shots h3{font-size:17px;margin:14px 0 4px}.shots p{margin:0;font-size:15px;color:var(--soft)}
-dl{margin:0}dt{font-weight:700;margin-top:26px}dt:first-child{margin-top:0}dd{margin:6px 0 0;color:var(--soft)}
-.log{list-style:none;margin:0;padding:0}.log li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
-.log b{font-variant-numeric:tabular-nums}.log span{color:var(--soft)}
-footer{padding-top:40px;padding-bottom:56px;font-size:14px;color:var(--soft);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-footer nav{display:flex;gap:18px}
-@media (max-width:700px){h1{font-size:32px}.hero{grid-template-columns:1fr;gap:32px}.hero video{margin:0 auto;max-width:240px}figcaption{text-align:center}
-.shots{grid-template-columns:1fr 1fr}.log li{grid-template-columns:1fr;gap:2px}.note{padding:26px 22px}header nav .sec{display:none}}</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>:root{--ink:#1E1A26;--soft:#5E5866;--line:#E7E0D6;--paper:#FBF8F2;--violet:#5B3FC4;--night:#1A1430;--gold:#F2C94C;--cream:#F4EEE4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 'Noto Sans KR',system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}.w{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+h1,h2{font-weight:900;letter-spacing:-.04em;margin:0}
+.hero{background:var(--violet);color:#fff;overflow:hidden}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px;font-size:15px}
+header nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap;color:rgba(255,255,255,.8)}header nav a{text-decoration:none}header nav a:hover{color:#fff}
+.brand{font-weight:700;text-decoration:none;display:flex;gap:10px;align-items:center;font-size:17px}.brand img{width:30px;height:30px;border-radius:9px}
+.langs{display:flex;gap:10px;font-size:13px;padding-left:14px;border-left:1px solid rgba(255,255,255,.3)}.langs a[aria-current]{color:#fff;font-weight:700;text-decoration:underline}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero .split{min-height:600px;padding-top:24px}
+h1{font-size:84px;line-height:1.05}
+.hero p{margin:28px 0 36px;font-size:19px;color:rgba(255,255,255,.88);max-width:28em}
+.play{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;text-decoration:none;padding:12px 22px 12px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.35)}
+.play svg{flex:none}.play span{display:flex;flex-direction:column;line-height:1.2;font-size:19px;font-weight:700}.play small{font-size:11px;font-weight:400;opacity:.85}
+.small{font-size:14px;color:rgba(255,255,255,.72);margin-top:18px}
+.stage{position:relative;align-self:end;height:620px}
+.device{position:absolute;width:320px;padding:11px;border-radius:52px;background:#0E0B16;box-shadow:inset 0 0 0 2px #2B2638,0 60px 90px -30px rgba(10,5,40,.75)}
+.device video,.device img{display:block;width:100%;height:auto;border-radius:42px}
+.hero .device{left:12%;top:40px;transform:perspective(1800px) rotateY(-20deg) rotateX(8deg) rotate(10deg)}
+.block{overflow:hidden}.block .split{min-height:560px}
+.block h2{font-size:60px;line-height:1.12}.block p{margin:24px 0 0;font-size:19px;max-width:24em}
+.block .stage{height:520px}.block .device{width:290px;left:50%;top:70px;transform:translateX(-50%) rotate(-7deg)}
+.block.flip .device{transform:translateX(-50%) rotate(7deg)}.block.flip .split > div:first-child{order:2}
+.cream{background:var(--cream)}.night{background:var(--night);color:#fff}.night p{color:rgba(255,255,255,.82)}.gold{background:var(--gold)}
+.cap{font-size:13px;color:rgba(255,255,255,.7);margin-top:14px}
+section.more{padding-top:96px;padding-bottom:96px}
+h2.sm{font-size:36px;margin-bottom:28px}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.faq div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 26px}
+.faq h3{margin:0 0 8px;font-size:17px}.faq p{margin:0;color:var(--soft);font-size:15px}.faq a{color:var(--violet)}
+.log{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid #D9CEF5}
+.log li{position:relative;padding:4px 0 26px}
+.log li:before{content:"";position:absolute;left:-33px;top:11px;width:12px;height:12px;border-radius:50%;background:var(--violet);box-shadow:0 0 0 4px #EEE8FD}
+.log b{display:block;font-variant-numeric:tabular-nums;font-size:15px}.log span{color:var(--soft)}
+footer{background:var(--night);color:rgba(255,255,255,.72);font-size:14px}
+footer .w{padding-top:36px;padding-bottom:48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}footer nav{display:flex;gap:18px}
+@media (max-width:860px){h1{font-size:52px}.block h2{font-size:40px}.split{grid-template-columns:1fr;gap:12px}
+.hero .split{padding-top:8px}.hero .stage{height:470px}.hero .device{width:250px;left:50%;top:30px;transform:translateX(-50%) perspective(1800px) rotateY(-16deg) rotate(8deg)}
+.block .split{padding-top:72px}.block .stage{height:420px}.block .device{width:240px;top:40px}.block.flip .split > div:first-child{order:0}
+.faq{grid-template-columns:1fr}section.more{padding-top:64px;padding-bottom:64px}header nav .sec{display:none}}</style>
 </head>
 <body>
+<div class="hero" id="top">
 <header class="w">
   <a class="brand" href="#top"><img src="assets/icon.png" alt="">데이지타로</a>
-  <nav aria-label="데이지타로"><a class="sec" href="#screens">화면</a><a class="sec" href="#faq">자주 묻는 질문</a><a class="sec" href="#log">업데이트</a><a href="mailto:daisytarot.help@gmail.com">문의</a>
+  <nav aria-label="데이지타로"><a class="sec" href="#rooms">화면</a><a class="sec" href="#faq">자주 묻는 질문</a><a class="sec" href="#log">업데이트</a><a href="mailto:daisytarot.help@gmail.com">문의</a>
     <span class="langs" role="group" aria-label="언어"><a href="" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('dt-lang','ko')}catch(e){}" aria-current="true">한국어</a><a href="en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dt-lang','en')}catch(e){}">English</a><a href="es/" hreflang="es" lang="es" onclick="try{localStorage.setItem('dt-lang','es')}catch(e){}">Español</a></span></nav>
 </header>
-<main class="w" id="top">
-<div class="hero">
+<div class="w split">
   <div>
-    <h1 class="serif">하루에 카드 한 장,<br>알림으로 받아요</h1>
+    <h1>하루 한 장,<br>데이지타로</h1>
     <p>정한 시간에 알림이 오면 카드 한 장을 뒤집어요. 오늘의 카드는 무료이고 로그인도 필요 없어요. 고민이 깊은 날엔 딥 타로나 사주방에 들어가 보세요.</p>
-    <a class="play" href="https://play.google.com/store/apps/details?id=com.daisytarot.app">Google Play에서 받기</a>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.daisytarot.app"><svg width="26" height="28" viewBox="0 0 24 26" aria-hidden="true"><path d="M3 2.5v21l17-10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span><small>다운로드하기</small>Google Play</span></a>
     <div class="small">Android 8.0 이상 · 한국어, English, Español · 아이폰 버전은 만드는 중이에요</div>
   </div>
-  <figure><video src="assets/tour.mp4" poster="assets/tour_poster.jpg" width="540" height="1200" autoplay muted loop playsinline preload="metadata" aria-label="오늘의 카드를 뽑고 텔레포트, 딥 타로, 해답의 서재, 상점을 둘러보는 앱 화면 녹화"></video><figcaption>실제 앱 화면 녹화 · 소리 없음</figcaption></figure>
+  <div class="stage"><div class="device"><img src="assets/shot_today.jpg" alt="알림에서 바로 뒤집어요" width="540" height="1200"></div></div>
 </div>
-<section><div class="note"><h2 class="serif">데이지타로에 대해</h2><p>데이지타로는 매일 정한 시간에 타로 카드 한 장을 알림으로 보내 주는 앱이에요. 카드 그림과 방, 화면은 모두 이 앱을 위해 만들었어요.</p><p>해석 문장은 AI(Anthropic의 Claude)가 써요. 해석에 필요한 카드 이름, 질문, 닉네임 같은 정보만 보내고, 광고에는 쓰지 않아요.</p><p>궁금한 점이나 불편한 점은 앱의 설정 › 고객 지원이나 메일로 보내 주세요.</p><p><a href="mailto:daisytarot.help@gmail.com">daisytarot.help@gmail.com</a></p></div></section>
-<section id="screens"><h2 class="serif">실제 앱 화면</h2><div class="shots"><div><img src="assets/scr_deep.webp" alt="딥 타로" loading="lazy" width="540" height="1205"><h3>딥 타로</h3><p>질문 하나를 두고 카드를 여러 장 펼쳐서 길게 읽어요.</p></div><div><img src="assets/scr_pair.webp" alt="페어 타로" loading="lazy" width="540" height="1205"><h3>페어 타로</h3><p>둘이 각자 카드를 고르고, 결과를 함께 받아요.</p></div><div><img src="assets/scr_saju.webp" alt="사주방" loading="lazy" width="540" height="1205"><h3>사주방</h3><p>태어난 때로 사주 원국을 계산해 풀어요. 처음 한 번은 무료예요.</p></div></div></section>
-<section id="faq"><h2 class="serif">자주 묻는 질문</h2><dl><dt>정말 무료인가요?</dt><dd>오늘의 카드는 무료예요. 딥 타로, 사주방 같은 방과 덱 그림은 포인트를 써요. 포인트는 앱 안에서 사거나, 기록에서 투표해서 받을 수 있어요.</dd><dt>AI가 쓰나요?</dt><dd>네. 해석 문장은 Anthropic의 Claude가 써요. 카드 이름, 질문, 닉네임처럼 해석에 필요한 것만 보내요.</dd><dt>내 정보는 어디에 저장되나요?</dt><dd>로그인하면 기록이 Supabase 서버에 저장돼서 다른 기기에서도 볼 수 있어요. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있어요.</dd><dt>그만 쓰고 싶으면요?</dt><dd>앱의 설정 › 계정 삭제를 누르면 계정과 기록이 바로 지워져요. 앱을 이미 지웠다면 <a href="delete-account.html">계정 삭제 요청</a>으로 알려 주세요.</dd></dl></section>
-<section id="log"><h2 class="serif">업데이트 기록</h2><ul class="log"><li><b>0.1.1 · 2026.12.11</b><span>해답의 서재·별자리방 스킨, 매운맛 해답의 책, 상점 탭 정리, 텔레포트 화면과 로그아웃 개선</span></li><li><b>0.1.0 · 2026.12</b><span>첫 공개. 데일리 타로, 딥 타로, 페어 타로, 사주방, 별자리방, 해답의 서재, 기록, 상점, 위젯</span></li></ul></section>
+</div>
+<main id="rooms"><section class="block cream"><div class="w split"><div><h2>알림에서 바로<br>뒤집어요</h2><p>정한 시간에 알림이 오면 카드 한 장. 해석까지 1분이면 다 읽어요.</p></div><div class="stage"><div class="device"><video src="assets/tour.mp4" poster="assets/tour_poster.jpg" width="540" height="1200" autoplay muted loop playsinline preload="metadata" aria-label="오늘의 카드를 뽑고 텔레포트, 딥 타로, 해답의 서재, 상점을 둘러보는 앱 화면 녹화"></video></div></div></div></section><section class="block night flip"><div class="w split"><div><h2>고민이 깊은 날은<br>방으로</h2><p>딥 타로, 페어 타로, 사주방, 별자리방, 해답의 서재. 고민에 맞는 방을 골라 들어가요.</p></div><div class="stage"><div class="device"><img src="assets/shot_rooms.jpg" alt="고민이 깊은 날은 방으로" loading="lazy" width="540" height="1200"></div></div></div></section><section class="block gold"><div class="w split"><div><h2>사주도, 별자리도<br>한 앱에서</h2><p>평생 사주, 오늘의 사주, 2027 신년운세, 별자리 운세, 해답의 책까지. 타로 말고도 볼 게 많아요.</p></div><div class="stage"><div class="device"><img src="assets/scr_saju.webp" alt="사주도, 별자리도 한 앱에서" loading="lazy" width="540" height="1200"></div></div></div></section>
+<section class="w more" id="faq"><h2 class="sm">자주 묻는 질문</h2><div class="faq"><div><h3>정말 무료인가요?</h3><p>오늘의 카드는 무료예요. 딥 타로, 사주방 같은 방과 덱 그림은 포인트를 써요. 포인트는 앱 안에서 사거나, 기록에서 투표해서 받을 수 있어요.</p></div><div><h3>AI가 쓰나요?</h3><p>네. 해석 문장은 Anthropic의 Claude가 써요. 카드 이름, 질문, 닉네임처럼 해석에 필요한 것만 보내요.</p></div><div><h3>내 정보는 어디에 저장되나요?</h3><p>로그인하면 기록이 Supabase 서버에 저장돼서 다른 기기에서도 볼 수 있어요. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있어요.</p></div><div><h3>그만 쓰고 싶으면요?</h3><p>앱의 설정 › 계정 삭제를 누르면 계정과 기록이 바로 지워져요. 앱을 이미 지웠다면 <a href="delete-account.html">계정 삭제 요청</a>으로 알려 주세요.</p></div></div></section>
+<section class="w more" id="log" style="padding-top:0"><h2 class="sm">업데이트 기록</h2><ul class="log"><li><b>0.1.1 · 2026.12.11</b><span>해답의 서재·별자리방 스킨, 매운맛 해답의 책, 상점 탭 정리, 텔레포트 화면과 로그아웃 개선</span></li><li><b>0.1.0 · 2026.12</b><span>첫 공개. 데일리 타로, 딥 타로, 페어 타로, 사주방, 별자리방, 해답의 서재, 기록, 상점, 위젯</span></li></ul></section>
 </main>
-<footer class="w">
+<footer><div class="w">
   <span>운영 데이지타로 · <a href="mailto:daisytarot.help@gmail.com">daisytarot.help@gmail.com</a></span>
   <nav><a href="privacy.html">개인정보처리방침</a><a href="delete-account.html">계정 삭제</a></nav>
-</footer>
+</div></footer>
 </body>
 </html>

@@ -4,97 +4,64 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daisy Tarot — una carta al día</title>
-<meta name="description" content="Saca la carta de tarot del día desde una notificación. Y además Tarot Deep, Tarot en pareja y la Sala de Saju.">
-<meta property="og:title" content="Daisy Tarot — una carta al día"><meta property="og:description" content="Saca la carta de tarot del día desde una notificación. Y además Tarot Deep, Tarot en pareja y la Sala de Saju.">
+<meta name="description" content="Tu carta de tarot del día, en una notificación a la hora que elijas. También Tarot Deep, Tarot en pareja y la Sala de Saju.">
+<meta property="og:title" content="Daisy Tarot — una carta al día"><meta property="og:description" content="Tu carta de tarot del día, en una notificación a la hora que elijas. También Tarot Deep, Tarot en pareja y la Sala de Saju.">
 <meta property="og:image" content="https://daisytarot.app/assets/card_01.webp"><meta property="og:type" content="website">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="ko" href="https://daisytarot.app/"><link rel="alternate" hreflang="en" href="https://daisytarot.app/en/"><link rel="alternate" hreflang="es" href="https://daisytarot.app/es/"><link rel="alternate" hreflang="x-default" href="https://daisytarot.app/en/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-<style>*{box-sizing:border-box}body{margin:0;background:#fff;color:#231C33;font-family:'Noto Sans KR',system-ui,sans-serif}
-a{color:#4B32A8}img{display:block}
-.w{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
-.serif{font-family:'Gowun Batang',serif}
-header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#231C33;font-weight:700;font-size:22px}
-nav.top{display:flex;align-items:center;gap:22px;flex-wrap:wrap;font-size:15px}nav.top a{text-decoration:none;color:#4E4660}
-.pill{background:#231C33;color:#fff!important;padding:12px 20px;border-radius:999px;font-weight:700}
-.langs{display:flex;gap:4px;border:1px solid #E3DACB;border-radius:999px;padding:3px}
-.langs a{font-size:13px;padding:6px 10px;border-radius:999px}.langs a[aria-current]{background:#F1ECFB;color:#4B32A8;font-weight:700}
-.row{display:flex;flex-wrap:wrap;align-items:center;gap:56px}.col{flex:1 1 420px;min-width:0}
-h1{margin:0;font-size:56px;line-height:1.2;letter-spacing:-.03em}h2{margin:0;font-size:36px;line-height:1.3;letter-spacing:-.02em}
-.lead{margin:0;font-size:18px;line-height:1.7;color:#4E4660}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;padding:16px 26px;border-radius:16px;font-size:17px;font-weight:700}
-.btn.dark{background:#231C33;color:#fff}.btn.ghost{color:#231C33;border:1px solid #D8CEC0}
-.tag{font-size:12px;font-weight:700;color:#8E7BD6;background:#F1ECFB;padding:4px 8px;border-radius:999px}
-.meta{font-size:14px;color:#7A7088}
-section{padding-top:96px;padding-bottom:96px}
-.cards{position:relative;height:460px}
-.cards img{position:absolute;width:240px;height:400px;object-fit:cover;border-radius:16px;box-shadow:0 24px 48px -16px rgba(50,30,100,.4)}
-.cards .back{left:calc(50% - 210px);top:30px;transform:rotate(-8deg)}.cards .front{left:calc(50% - 50px);top:10px;transform:rotate(5deg)}
-.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
-.shot{border-radius:28px;padding-top:28px;display:flex;justify-content:center;overflow:hidden;height:380px}
-.shot img{width:220px;height:473px;object-fit:cover;object-position:top;border-radius:24px 24px 0 0;border:7px solid;border-bottom:none}
-@media (max-width:640px){h1{font-size:40px}h2{font-size:28px}.cards{height:380px}.cards img{width:190px;height:317px}.cards .back{left:calc(50% - 165px)}.cards .front{left:calc(50% - 30px)}}</style>
+<style>:root{--ink:#2A2530;--soft:#5E5866;--line:#E4DDD2;--paper:#FBF8F2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 'Noto Sans KR',system-ui,sans-serif}
+a{color:inherit}.w{max-width:880px;margin:0 auto;padding:0 24px}.serif{font-family:'Gowun Batang',serif}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px;font-size:15px}
+header nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap;color:var(--soft)}header nav a{text-decoration:none}
+.brand{font-weight:700;text-decoration:none;display:flex;gap:10px;align-items:center}.brand img{width:28px;height:28px;border-radius:8px}
+.langs{display:flex;gap:10px;font-size:13px}.langs a[aria-current]{color:var(--ink);font-weight:700;text-decoration:underline}
+h1{font-size:44px;line-height:1.3;margin:0 0 20px;letter-spacing:-.02em}h2{font-size:26px;line-height:1.4;margin:0 0 20px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding:24px 0 72px;border:0}
+.hero p{margin:0 0 28px;color:var(--soft);font-size:17px}
+.play{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:14px 22px;border-radius:10px;font-weight:700}
+.small{font-size:14px;color:var(--soft);margin-top:14px}
+.hero figure{margin:0}.hero img{width:100%;height:auto;max-width:300px;border-radius:14px;display:block;margin-left:auto}
+figcaption{font-size:13px;color:var(--soft);margin-top:10px;text-align:right}
+.note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px 36px}.note p{margin:0 0 14px}.note p:last-child{margin:0}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.shots img{width:100%;height:auto;aspect-ratio:9/19;object-fit:cover;object-position:top;border-radius:16px;border:1px solid var(--line);display:block}
+.shots h3{font-size:17px;margin:14px 0 4px}.shots p{margin:0;font-size:15px;color:var(--soft)}
+dl{margin:0}dt{font-weight:700;margin-top:26px}dt:first-child{margin-top:0}dd{margin:6px 0 0;color:var(--soft)}
+.log{list-style:none;margin:0;padding:0}.log li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.log b{font-variant-numeric:tabular-nums}.log span{color:var(--soft)}
+footer{padding-top:40px;padding-bottom:56px;font-size:14px;color:var(--soft);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer nav{display:flex;gap:18px}
+@media (max-width:700px){h1{font-size:32px}.hero{grid-template-columns:1fr;gap:32px}.hero img{margin:0 auto;max-width:240px}figcaption{text-align:center}
+.shots{grid-template-columns:1fr 1fr}.log li{grid-template-columns:1fr;gap:2px}.note{padding:26px 22px}header nav .sec{display:none}}</style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="dt-tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#4A2FD0"/></linearGradient><radialGradient id="dt-core"><stop offset="0" stop-color="#FFD866"/><stop offset="1" stop-color="#FFB020"/></radialGradient></defs></svg>
 <header class="w">
-  <a class="brand" href="#top"><svg width="36" height="36" viewBox="14 14 80 80" aria-hidden="true" style="flex:none"><rect x="14" y="14" width="80" height="80" rx="22" fill="url(#dt-tile)"/><g fill="#fff"><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(0 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(45 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(90 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(135 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(180 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(225 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(270 54 54)"/><ellipse cx="54" cy="41.5" rx="6" ry="10.5" transform="rotate(315 54 54)"/></g><circle cx="54" cy="54" r="7.5" fill="url(#dt-core)"/></svg><span class="serif">Daisy Tarot</span></a>
-  <nav class="top" aria-label="Daisy Tarot"><a href="#today">Carta del día</a><a href="#rooms">Salas</a><a href="#decks">Barajas</a>
-    <span class="langs" role="group" aria-label="Idioma"><a href="../" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('dt-lang','ko')}catch(e){}">한국어</a><a href="../en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dt-lang','en')}catch(e){}">English</a><a href="../es/" hreflang="es" lang="es" onclick="try{localStorage.setItem('dt-lang','es')}catch(e){}" aria-current="true">Español</a></span><a class="pill" href="#start">Descargar</a></nav>
+  <a class="brand" href="#top"><img src="../assets/icon.png" alt="">Daisy Tarot</a>
+  <nav aria-label="Daisy Tarot"><a class="sec" href="#screens">Pantallas</a><a class="sec" href="#faq">Preguntas</a><a class="sec" href="#log">Novedades</a><a href="mailto:daisytarot.help@gmail.com">Contacto</a>
+    <span class="langs" role="group" aria-label="Idioma"><a href="../" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('dt-lang','ko')}catch(e){}">한국어</a><a href="../en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dt-lang','en')}catch(e){}">English</a><a href="../es/" hreflang="es" lang="es" onclick="try{localStorage.setItem('dt-lang','es')}catch(e){}" aria-current="true">Español</a></span></nav>
 </header>
-<main>
-<section id="top" class="w row" style="padding-top:40px">
-  <div class="col" style="display:flex;flex-direction:column;gap:24px">
-    <h1 class="serif">Abre el aviso:<br>tu carta de hoy<br>te espera</h1>
-    <p class="lead">Cada día, a la hora que elijas, gira una carta desde el aviso.</p>
-    <div class="btns"><a class="btn dark" href="https://play.google.com/store/apps/details?id=com.daisytarot.app"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Disponible en Google Play</a>
-      <span class="btn ghost" aria-disabled="true"><svg width="18" height="20" viewBox="0 0 18 22" aria-hidden="true"><rect x="1.5" y="1" width="15" height="20" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 17.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>App Store <span class="tag">Muy pronto</span></span></div>
-    <span class="meta">Gratis · sin cuenta · 한국어 · English · Español</span>
+<main class="w" id="top">
+<div class="hero">
+  <div>
+    <h1 class="serif">Una carta al día,<br>en una notificación</h1>
+    <p>Cuando llega el aviso a la hora que elegiste, gira una carta. La carta del día es gratis y no necesita cuenta. Los días con más dudas, entra en Tarot Deep o en la Sala de Saju.</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.daisytarot.app">Disponible en Google Play</a>
+    <div class="small">Android 8.0 o superior · 한국어, English, Español · estamos preparando la versión para iPhone</div>
   </div>
-  <div class="col cards" role="img" aria-label="I · El Mago — Haz realidad lo que quieres">
-    <img class="back" src="../assets/card_back.webp" alt="">
-    <img class="front" src="../assets/card_01.webp" alt="">
-  </div>
-</section>
-
-<section id="today" class="w row" style="border-top:1px solid #ECE6F5">
-  <div class="col" style="display:flex;flex-direction:column;gap:16px">
-    <h2 class="serif">Una carta para abrir el día</h2><p class="lead">Una carta y una frase para hoy. La lees antes de que cambie el semáforo.</p>
-  </div>
-  <div class="col" style="border:1px solid #E8E0D2;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:10px">
-    <span class="meta">I · El Mago</span><strong class="serif" style="font-size:28px;line-height:1.3">Haz realidad lo que quieres</strong>
-    <p style="margin:6px 0 0;font-size:16px;line-height:1.7;color:#3D3550">Lo que necesitas ya está en tus manos. Empieza hoy algo que has ido aplazando.</p>
-  </div>
-</section>
-
-<section id="rooms" class="w" style="display:flex;flex-direction:column;gap:48px;border-top:1px solid #ECE6F5">
-  <h2 class="serif">¿Algo te inquieta? Entra en una sala</h2>
-  <div class="rooms"><article style="display:flex;flex-direction:column;gap:14px"><div class="shot" style="background:#1B1430"><img src="../assets/scr_deep.webp" alt="Pantalla de Tarot Deep" style="border-color:#0E0A18" loading="lazy" width="220" height="473"></div><h3 style="margin:0;font-size:20px">Tarot Deep</h3><p class="serif" style="margin:0;font-size:16px;line-height:1.6;color:#3D3550;padding-left:12px;border-left:2px solid #8E7BD6">“Hola. ¿Qué te trae hoy?”</p></article><article style="display:flex;flex-direction:column;gap:14px"><div class="shot" style="background:#E6F3EA"><img src="../assets/scr_pair.webp" alt="Pantalla de Tarot en pareja" style="border-color:#15111F" loading="lazy" width="220" height="473"></div><h3 style="margin:0;font-size:20px">Tarot en pareja</h3><p class="serif" style="margin:0;font-size:16px;line-height:1.6;color:#3D3550;padding-left:12px;border-left:2px solid #4E9A72">“¿Elegimos cartas con alguien?”</p></article><article style="display:flex;flex-direction:column;gap:14px"><div class="shot" style="background:#F1E7D4"><img src="../assets/scr_saju.webp" alt="Pantalla de la Sala de Saju" style="border-color:#2B2320" loading="lazy" width="220" height="473"></div><h3 style="margin:0;font-size:20px">Sala de Saju</h3><p class="serif" style="margin:0;font-size:16px;line-height:1.6;color:#3D3550;padding-left:12px;border-left:2px solid #A8322A">“Leeré con mi pincel los ocho caracteres de tu nacimiento.”</p></article></div>
-</section>
-
-<section id="decks" class="w" style="display:flex;flex-direction:column;gap:48px;border-top:1px solid #ECE6F5">
-  <h2 class="serif">Las mismas cartas, otro arte</h2>
-  <div style="display:flex;gap:28px;justify-content:center;flex-wrap:wrap"><figure style="margin:0;display:flex;flex-direction:column;gap:12px"><img src="../assets/card_01.webp" alt="El Mago, Daisy clásica" loading="lazy" width="180" height="300" style="width:180px;height:300px;object-fit:cover;border-radius:12px;box-shadow:0 16px 30px -12px rgba(60,40,90,.35)"><figcaption style="font-size:14px;color:#4E4660;text-align:center">Daisy clásica <span style="color:#9A8FA8">· básica</span></figcaption></figure><figure style="margin:0;display:flex;flex-direction:column;gap:12px"><img src="../assets/deck_gold.webp" alt="El Mago, Baraja negro y oro" loading="lazy" width="180" height="300" style="width:180px;height:300px;object-fit:cover;border-radius:12px;box-shadow:0 16px 30px -12px rgba(60,40,90,.35)"><figcaption style="font-size:14px;color:#4E4660;text-align:center">Baraja negro y oro <span style="color:#9A8FA8">· 300P</span></figcaption></figure><figure style="margin:0;display:flex;flex-direction:column;gap:12px"><img src="../assets/deck_cat.webp" alt="El Mago, Baraja de gatos" loading="lazy" width="180" height="300" style="width:180px;height:300px;object-fit:cover;border-radius:12px;box-shadow:0 16px 30px -12px rgba(60,40,90,.35)"><figcaption style="font-size:14px;color:#4E4660;text-align:center">Baraja de gatos <span style="color:#9A8FA8">· 300P</span></figcaption></figure></div>
-</section>
-
-<section id="start" class="w" style="padding-top:0">
-  <div style="background:#231C33;color:#fff;border-radius:32px;padding:56px 44px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between">
-    <div style="display:flex;flex-direction:column;gap:20px">
-      <h2 class="serif">Instálala y en un minuto<br>gira tu primera carta</h2>
-      <div class="btns"><a class="btn" style="background:#F2C94C;color:#231C33" href="https://play.google.com/store/apps/details?id=com.daisytarot.app"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Disponible en Google Play</a>
-        <span class="btn" aria-disabled="true" style="color:#fff;border:1px solid rgba(255,255,255,.35)"><svg width="18" height="20" viewBox="0 0 18 22" aria-hidden="true"><rect x="1.5" y="1" width="15" height="20" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 17.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>App Store <span class="tag" style="color:#231C33;background:#D9D1EE">Muy pronto</span></span></div>
-      <span style="font-size:14px;color:#B9B0D1">Android 8.0 o superior · iPhone pronto en la App Store</span>
-    </div>
-    <ol style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px"><li style="display:flex;gap:16px;align-items:baseline;font-size:18px"><span style="color:#F2C94C;font-weight:700">1</span>Descarga la app</li><li style="display:flex;gap:16px;align-items:baseline;font-size:18px"><span style="color:#F2C94C;font-weight:700">2</span>Elige la hora del aviso</li><li style="display:flex;gap:16px;align-items:baseline;font-size:18px"><span style="color:#F2C94C;font-weight:700">3</span>Gira tu primera carta</li></ol>
-  </div>
-</section>
+  <figure><img src="../assets/card_01.webp" alt="El Mago de la baraja Daisy clásica" width="600" height="1000"><figcaption>Arte de cartas de la app · I El Mago</figcaption></figure>
+</div>
+<section><div class="note"><h2 class="serif">Sobre Daisy Tarot</h2><p>Daisy Tarot te envía una carta de tarot al día, en una notificación, a la hora que elijas. El arte de las cartas, las salas y las pantallas se hicieron para esta app.</p><p>Las lecturas las escribe una IA (Claude, de Anthropic). Solo se envía lo que la lectura necesita, como los nombres de las cartas, tu pregunta y tu apodo, y nada se usa para publicidad.</p><p>¿Dudas o problemas? Escríbenos desde Ajustes › Ayuda en la app o por correo.</p><p><a href="mailto:daisytarot.help@gmail.com">daisytarot.help@gmail.com</a></p></div></section>
+<section id="screens"><h2 class="serif">Pantallas reales de la app</h2><div class="shots"><div><img src="../assets/scr_deep.webp" alt="Tarot Deep" loading="lazy" width="540" height="1205"><h3>Tarot Deep</h3><p>Varias cartas para una sola pregunta y una lectura más larga.</p></div><div><img src="../assets/scr_pair.webp" alt="Tarot en pareja" loading="lazy" width="540" height="1205"><h3>Tarot en pareja</h3><p>Cada persona elige sus cartas y reciben el resultado juntas.</p></div><div><img src="../assets/scr_saju.webp" alt="Sala de Saju" loading="lazy" width="540" height="1205"><h3>Sala de Saju</h3><p>Tu carta de los Cuatro Pilares, calculada con tu hora de nacimiento y leída para ti. La primera lectura es gratis.</p></div></div></section>
+<section id="faq"><h2 class="serif">Preguntas frecuentes</h2><dl><dt>¿De verdad es gratis?</dt><dd>La carta del día es gratis. Salas como Tarot Deep o la Sala de Saju, y el arte de otras barajas, usan puntos. Puedes comprarlos en la app o ganarlos votando en tu diario.</dd><dt>¿Usa IA?</dt><dd>Sí. Las lecturas las escribe Claude, de Anthropic. Solo se envía lo que la lectura necesita, como los nombres de las cartas, tu pregunta y tu apodo.</dd><dt>¿Dónde se guardan mis datos?</dt><dd>Si inicias sesión, tus registros se guardan en Supabase para que los veas en otros dispositivos. Los detalles están en la <a href="../privacy.html">política de privacidad</a>.</dd><dt>¿Y si quiero dejarlo?</dt><dd>Ajustes › Eliminar cuenta en la app borra tu cuenta y tus registros al momento. Si ya desinstalaste la app, <a href="../delete-account.html">pide la eliminación aquí</a>.</dd></dl></section>
+<section id="log"><h2 class="serif">Novedades</h2><ul class="log"><li><b>0.1.1 · 11 dic 2026</b><span>Aspectos para la Biblioteca de Respuestas y la Sala de las Estrellas, el libro picante, pestañas de tienda más claras, mejoras en Teletransporte y cierre de sesión</span></li><li><b>0.1.0 · dic 2026</b><span>Primera versión: tarot diario, Tarot Deep, Tarot en pareja, Sala de Saju, Sala de las Estrellas, la Biblioteca de Respuestas, diario, tienda, widgets</span></li></ul></section>
 </main>
-<footer class="w" style="padding-top:28px;padding-bottom:48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:14px;color:#6B6280">
-  <span>© 2026 Daisy Tarot</span>
-  <nav style="display:flex;gap:22px"><a href="../privacy.html">Política de privacidad</a><a href="../delete-account.html">Eliminar tu cuenta</a></nav>
+<footer class="w">
+  <span>Gestionado por Daisy Tarot · <a href="mailto:daisytarot.help@gmail.com">daisytarot.help@gmail.com</a></span>
+  <nav><a href="../privacy.html">Política de privacidad</a><a href="../delete-account.html">Eliminar tu cuenta</a></nav>
 </footer>
 </body>
 </html>

@@ -24,7 +24,7 @@ section{padding:64px 0;border-top:1px solid var(--line)}
 .hero p{margin:0 0 28px;color:var(--soft);font-size:17px}
 .play{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:14px 22px;border-radius:10px;font-weight:700}
 .small{font-size:14px;color:var(--soft);margin-top:14px}
-.hero figure{margin:0}.hero img{width:100%;height:auto;max-width:300px;border-radius:14px;display:block;margin-left:auto}
+.hero figure{margin:0}.hero video{width:100%;height:auto;max-width:300px;border-radius:14px;display:block;margin-left:auto}
 figcaption{font-size:13px;color:var(--soft);margin-top:10px;text-align:right}
 .note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px 36px}.note p{margin:0 0 14px}.note p:last-child{margin:0}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
@@ -35,7 +35,7 @@ dl{margin:0}dt{font-weight:700;margin-top:26px}dt:first-child{margin-top:0}dd{ma
 .log b{font-variant-numeric:tabular-nums}.log span{color:var(--soft)}
 footer{padding-top:40px;padding-bottom:56px;font-size:14px;color:var(--soft);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 footer nav{display:flex;gap:18px}
-@media (max-width:700px){h1{font-size:32px}.hero{grid-template-columns:1fr;gap:32px}.hero img{margin:0 auto;max-width:240px}figcaption{text-align:center}
+@media (max-width:700px){h1{font-size:32px}.hero{grid-template-columns:1fr;gap:32px}.hero video{margin:0 auto;max-width:240px}figcaption{text-align:center}
 .shots{grid-template-columns:1fr 1fr}.log li{grid-template-columns:1fr;gap:2px}.note{padding:26px 22px}header nav .sec{display:none}}</style>
 </head>
 <body>
@@ -52,7 +52,7 @@ footer nav{display:flex;gap:18px}
     <a class="play" href="https://play.google.com/store/apps/details?id=com.daisytarot.app">Get it on Google Play</a>
     <div class="small">Android 8.0 or later · 한국어, English, Español · an iPhone version is in the works</div>
   </div>
-  <figure><img src="../assets/card_01.webp" alt="The Magician from the Daisy Classic deck" width="600" height="1000"><figcaption>Card art from the app · I The Magician</figcaption></figure>
+  <figure><video src="../assets/tour.mp4" poster="../assets/tour_poster.jpg" width="540" height="1200" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of the app: drawing today's card, then Teleport, Deep Tarot, the Answer Library and the shop"></video><figcaption>A real screen recording of the app (Korean) · no sound</figcaption></figure>
 </div>
 <section><div class="note"><h2 class="serif">About Daisy Tarot</h2><p>Daisy Tarot sends you one tarot card a day, by notification, at the time you choose. The card art, rooms and screens were all made for this app.</p><p>Readings are written by AI (Anthropic's Claude). Only what a reading needs, such as the card names, your question and nickname, is sent, and none of it is used for ads.</p><p>Questions or problems? Write to us from Settings › Help in the app, or by email.</p><p><a href="mailto:daisytarot.help@gmail.com">daisytarot.help@gmail.com</a></p></div></section>
 <section id="screens"><h2 class="serif">Real screens from the app</h2><div class="shots"><div><img src="../assets/scr_deep.webp" alt="Deep Tarot" loading="lazy" width="540" height="1205"><h3>Deep Tarot</h3><p>Lay out several cards for one question and get a longer reading.</p></div><div><img src="../assets/scr_pair.webp" alt="Pair Tarot" loading="lazy" width="540" height="1205"><h3>Pair Tarot</h3><p>Two people each pick cards and get the result together.</p></div><div><img src="../assets/scr_saju.webp" alt="Saju room" loading="lazy" width="540" height="1205"><h3>Saju room</h3><p>Your Four Pillars chart, worked out from your birth time and read for you. The first reading is free.</p></div></div></section>

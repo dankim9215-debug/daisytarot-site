@@ -106,7 +106,8 @@ async function startOtp() {
   if (!factor) {
     for (const f of u.factors || []) if (f.status === "unverified") await auth(`factors/${f.id}`, "DELETE"); // an earlier QR never confirmed
     factor = await auth("factors", "POST", { factor_type: "totp", friendly_name: "admin " + Date.now(), issuer: "Daisy Tarot Admin" });
-    $("qr").src = factor.totp.qr_code; $("secret").textContent = factor.totp.secret;
+    const q = factor.totp.qr_code; // GoTrue sends raw SVG text (older versions a data: URL)
+    $("qr").src = q.startsWith("data:") ? q : "data:image/svg+xml;charset=utf-8," + encodeURIComponent(q); $("secret").textContent = factor.totp.secret;
   }
   $("login").hidden = true; $("otp").hidden = false; $("code").value = ""; $("code").focus();
 }

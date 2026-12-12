@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>デイジータロット — 1日1枚のカード</title>
+<meta name="description" content="決めた時間に通知で届く、今日のタロットカード。ディープタロット、ペアタロット、四柱推命の部屋もあります。">
+<meta property="og:title" content="デイジータロット — 1日1枚のカード"><meta property="og:description" content="決めた時間に通知で届く、今日のタロットカード。ディープタロット、ペアタロット、四柱推命の部屋もあります。">
+<meta property="og:image" content="https://daisytarot.app/assets/card_01.webp"><meta property="og:type" content="website">
+<meta name="theme-color" content="#5B3FC4">
+<link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="ko" href="https://daisytarot.app/"><link rel="alternate" hreflang="en" href="https://daisytarot.app/en/"><link rel="alternate" hreflang="es" href="https://daisytarot.app/es/"><link rel="alternate" hreflang="ja" href="https://daisytarot.app/ja/"><link rel="alternate" hreflang="x-default" href="https://daisytarot.app/en/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>:root{--ink:#1E1A26;--soft:#5E5866;--line:#E7E0D6;--paper:#FBF8F2;--violet:#5B3FC4;--night:#1A1430;--gold:#F2C94C;--cream:#F4EEE4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 'Noto Sans KR',system-ui,sans-serif;overflow-x:hidden}
+html:lang(ja) body{font-family:'Noto Sans JP','Noto Sans KR',system-ui,sans-serif}
+a{color:inherit}.w{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+h1,h2{font-weight:900;letter-spacing:-.04em;margin:0}
+.hero{background:var(--violet);color:#fff;overflow:hidden}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px;font-size:15px}
+header nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap;color:rgba(255,255,255,.8)}header nav a{text-decoration:none}header nav a:hover{color:#fff}
+.brand{font-weight:700;text-decoration:none;display:flex;gap:10px;align-items:center;font-size:17px}.brand img{width:30px;height:30px;border-radius:9px}
+.langs{display:flex;gap:10px;font-size:13px;padding-left:14px;border-left:1px solid rgba(255,255,255,.3)}.langs a[aria-current]{color:#fff;font-weight:700;text-decoration:underline}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero .split{min-height:600px;padding-top:24px}
+h1{font-size:84px;line-height:1.05}
+.hero p{margin:28px 0 36px;font-size:19px;color:rgba(255,255,255,.88);max-width:28em}
+.play{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;text-decoration:none;padding:12px 22px 12px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.35)}
+.play svg{flex:none}.play span{display:flex;flex-direction:column;line-height:1.2;font-size:19px;font-weight:700}.play small{font-size:11px;font-weight:400;opacity:.85}
+.small{font-size:14px;color:rgba(255,255,255,.72);margin-top:18px}
+.stage{position:relative;align-self:end;height:620px}
+.device{position:absolute;width:320px;padding:11px;border-radius:52px;background:#0E0B16;box-shadow:inset 0 0 0 2px #2B2638,0 60px 90px -30px rgba(10,5,40,.75)}
+.device video,.device img{display:block;width:100%;height:auto;border-radius:42px}
+.hero .device{left:12%;top:40px;transform:perspective(1800px) rotateY(-20deg) rotateX(8deg) rotate(10deg)}
+.block{overflow:hidden}.block .split{min-height:560px}
+.block h2{font-size:60px;line-height:1.12}.block p{margin:24px 0 0;font-size:19px;max-width:24em}
+.block .stage{height:520px}.block .device{width:290px;left:50%;top:70px;transform:translateX(-50%) rotate(-7deg)}
+.block.flip .device{transform:translateX(-50%) rotate(7deg)}.block.flip .split > div:first-child{order:2}
+.cream{background:var(--cream)}.night{background:var(--night);color:#fff}.night p{color:rgba(255,255,255,.82)}.gold{background:var(--gold)}.pink{background:#F7DCE6}
+.cap{font-size:13px;color:rgba(255,255,255,.7);margin-top:14px}
+section.more{padding-top:96px;padding-bottom:96px}
+h2.sm{font-size:36px;margin-bottom:28px}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.faq div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 26px}
+.faq h3{margin:0 0 8px;font-size:17px}.faq p{margin:0;color:var(--soft);font-size:15px}.faq a{color:var(--violet)}
+.log{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid #D9CEF5}
+.log li{position:relative;padding:4px 0 26px}
+.log li:before{content:"";position:absolute;left:-33px;top:11px;width:12px;height:12px;border-radius:50%;background:var(--violet);box-shadow:0 0 0 4px #EEE8FD}
+.log b{display:block;font-variant-numeric:tabular-nums;font-size:15px}.log span{color:var(--soft)}
+footer{background:var(--night);color:rgba(255,255,255,.72);font-size:14px}
+footer .w{padding-top:36px;padding-bottom:48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}footer nav{display:flex;gap:18px}
+@media (max-width:860px){h1{font-size:52px}.block h2{font-size:40px}.split{grid-template-columns:1fr;gap:12px}
+.hero .split{padding-top:8px}.hero .stage{height:470px}.hero .device{width:250px;left:50%;top:30px;transform:translateX(-50%) perspective(1800px) rotateY(-16deg) rotate(8deg)}
+.block .split{padding-top:72px}.block .stage{height:420px}.block .device{width:240px;top:40px}.block.flip .split > div:first-child{order:0}
+.faq{grid-template-columns:1fr}section.more{padding-top:64px;padding-bottom:64px}header nav .sec{display:none}}</style>
+</head>
+<body>
+<div class="hero" id="top">
+<header class="w">
+  <a class="brand" href="#top"><img src="../assets/icon.png" alt="">デイジータロット</a>
+  <nav aria-label="デイジータロット"><a class="sec" href="#rooms">画面</a><a class="sec" href="#faq">よくある質問</a><a class="sec" href="#log">アップデート</a><a href="mailto:daisytarot.help@gmail.com">お問い合わせ</a>
+    <span class="langs" role="group" aria-label="言語"><a href="../" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('dt-lang','ko')}catch(e){}">한국어</a><a href="../en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dt-lang','en')}catch(e){}">English</a><a href="../es/" hreflang="es" lang="es" onclick="try{localStorage.setItem('dt-lang','es')}catch(e){}">Español</a><a href="../ja/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('dt-lang','ja')}catch(e){}" aria-current="true">日本語</a></span></nav>
+</header>
+<div class="w split">
+  <div>
+    <h1>1日1枚、<br>デイジータロット</h1>
+    <p>決めた時間に通知が届いたら、カードを1枚めくりましょう。今日のカードは無料で、ログインも不要です。悩みが深い日は、ディープタロットや四柱推命の部屋へどうぞ。</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.daisytarot.app"><svg width="26" height="28" viewBox="0 0 24 26" aria-hidden="true"><path d="M3 2.5v21l17-10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span><small>手に入れよう</small>Google Play</span></a>
+    <div class="small">Android 8.0 以上 · 한국어, English, Español, 日本語 · iPhone 版は準備中です</div>
+  </div>
+  <div class="stage"><div class="device"><img src="../assets/shot_today.jpg" alt="通知から すぐにめくる" width="540" height="1200"></div></div>
+</div>
+</div>
+<main id="rooms"><section class="block cream"><div class="w split"><div><h2>通知から<br>すぐにめくる</h2><p>決めた時間に通知が届いたら、カードを1枚。解釈は1分で読み終わります。</p></div><div class="stage"><div class="device"><video src="../assets/alert.mp4" poster="../assets/alert_poster.jpg" width="540" height="1206" autoplay muted loop playsinline preload="metadata" aria-label="通知から すぐにめくる"></video></div></div></div></section><section class="block pink flip"><div class="w split"><div><h2>ふたりで<br>一緒に引く</h2><p>恋人や友だちとそれぞれカードを3枚選ぶと、ふたりの気持ちを一緒に読み解きます。1台のスマホでも、それぞれのスマホでもできます。</p></div><div class="stage"><div class="device"><video src="../assets/pair.mp4" poster="../assets/pair_poster.jpg" width="540" height="1206" autoplay muted loop playsinline preload="metadata" aria-label="ふたりで 一緒に引く"></video></div></div></div></section><section class="block night"><div class="w split"><div><h2>悩みが深い日は<br>部屋へ</h2><p>ディープタロット、ペアタロット、四柱推命の部屋、星の部屋、答えの図書館。悩みに合った部屋を選んで入りましょう。</p></div><div class="stage"><div class="device"><img src="../assets/shot_rooms.jpg" alt="悩みが深い日は 部屋へ" loading="lazy" width="540" height="1200"></div></div></div></section><section class="block gold flip"><div class="w split"><div><h2>四柱推命も星座も<br>ひとつのアプリで</h2><p>生涯の四柱推命、今日の四柱推命、2027年の運勢、星座占い、答えの本まで。タロット以外にも見どころがたくさんあります。</p></div><div class="stage"><div class="device"><img src="../assets/scr_saju.webp" alt="四柱推命も星座も ひとつのアプリで" loading="lazy" width="540" height="1200"></div></div></div></section>
+<section class="w more" id="faq"><h2 class="sm">よくある質問</h2><div class="faq"><div><h3>本当に無料ですか？</h3><p>今日のカードは無料です。ディープタロットや四柱推命の部屋などの部屋と、デッキのイラストにはポイントを使います。ポイントはアプリ内で購入するか、記録で投票して貯めることもできます。</p></div><div><h3>AIを使っていますか？</h3><p>はい。解釈の文章は Anthropic の Claude が書いています。カード名、質問、ニックネームなど、解釈に必要な情報だけを送ります。</p></div><div><h3>私のデータはどこに保存されますか？</h3><p>ログインすると記録が Supabase のサーバーに保存され、ほかの端末でも見られます。詳しくは<a href="../privacy.html">プライバシーポリシー</a>をご覧ください。</p></div><div><h3>使うのをやめたいときは？</h3><p>アプリの設定 › アカウント削除を押すと、アカウントと記録がすぐに削除されます。アプリをすでに削除した場合は、<a href="../delete-account.html">アカウント削除リクエスト</a>からお知らせください。</p></div></div></section>
+<section class="w more" id="log" style="padding-top:0"><h2 class="sm">アップデート履歴</h2><ul class="log"><li><b>0.1.1 · 2026年12月11日</b><span>答えの図書館・星の部屋のスキン、辛口の答えの本、ショップタブの整理、テレポート画面とログアウトの改善</span></li><li><b>0.1.0 · 2026年12月</b><span>初公開。デイリータロット、ディープタロット、ペアタロット、四柱推命の部屋、星の部屋、答えの図書館、記録、ショップ、ウィジェット</span></li></ul></section>
+</main>
+<footer><div class="w">
+  <span>運営：デイジータロット · <a href="mailto:daisytarot.help@gmail.com">daisytarot.help@gmail.com</a></span>
+  <nav><a href="../privacy.html">プライバシーポリシー</a><a href="../delete-account.html">アカウント削除</a></nav>
+</div></footer>
+</body>
+</html>

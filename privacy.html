@@ -25,6 +25,7 @@
 <tr><td>사주 정보: 태어난 시각, 양력·음력(윤달), 성별, 태어난 곳(적은 도시 이름과 시각 보정용 경도·시간대), 사주 풀이 결과</td><td>사주방을 쓸 때</td><td>사주 원국 계산과 풀이 작성, 같은 풀이의 중복 비용 방지</td></tr>
 <tr><td>뽑은 카드, 질문, 해석 결과, 기록(일기), 포인트·구매 내역</td><td>앱을 쓸 때</td><td>기록 보관과 동기화, 같은 날 같은 질문의 중복 비용 방지, 하루 이용 횟수 관리</td></tr>
 <tr><td>페어 타로 정보(파트너 연결, 각자 고른 카드, 함께 받은 결과)</td><td>페어 타로를 쓸 때</td><td>두 사람의 해석 생성과 전달</td></tr>
+<tr><td>'그 사람 마음'에 등록한 다른 사람의 정보(이름이나 부르는 말, 관계, 사주로 볼 때 생년월일·양력/음력·태어난 시각·성별·태어난 곳)</td><td>'그 사람 마음'(혼자 보기, 사주방)에서 그 사람을 등록할 때</td><td>그 사람의 마음을 읽는 해석 작성. 내 계정의 기록에만 저장되고, 그 사람에게 알리거나 다른 목적으로 쓰지 않습니다. 다른 사람의 정보는 꼭 필요한 만큼만 적어 주세요</td></tr>
 <tr><td>푸시 알림 토큰, 앱 언어</td><td>로그인 후 / 알림을 켤 때</td><td>페어 타로 알림, 이벤트·혜택 알림(마케팅 정보, 수신에 동의한 경우만)</td></tr>
 <tr><td>고객 지원 문의 내용, 답장 받을 이메일, 앱 버전, (오류 신고 때) 휴대폰 모델과 안드로이드 버전</td><td>문의를 보낼 때</td><td>문의 답변</td></tr>
 </table>
@@ -34,10 +35,10 @@
 <table>
 <tr><th>업체</th><th>맡기는 일</th><th>위치</th></tr>
 <tr><td>Supabase</td><td>로그인, 데이터 저장, 서버 기능</td><td>호주(시드니)</td></tr>
-<tr><td>Anthropic (Claude)</td><td>카드·사주 해석 문장 생성. 카드 이름, 질문, 닉네임, 생년월일과 서버가 계산한 사주 원국(태어난 연·월·일·시의 간지, 성별)이 전달됩니다</td><td>미국</td></tr>
+<tr><td>Anthropic (Claude)</td><td>카드·사주 해석 문장 생성. 카드 이름, 질문, 닉네임, 생년월일과 서버가 계산한 사주 원국(태어난 연·월·일·시의 간지, 성별)이 전달됩니다. '그 사람 마음'에서는 그 사람의 이름, 관계와 그 사람의 사주 원국, 그리고 내 닉네임(없으면 이름)도 전달됩니다</td><td>미국</td></tr>
 <tr><td>Google Firebase Cloud Messaging</td><td>푸시 알림 전달</td><td>미국</td></tr>
 <tr><td>Google (구글 로그인)</td><td>계정 인증</td><td>미국</td></tr>
-<tr><td>Google 지명 검색(폰 내장)</td><td>사주방에 적은 태어난 곳 이름으로 좌표 찾기</td><td>미국</td></tr>
+<tr><td>Google 지명 검색(폰 내장)</td><td>사주방에 적은 태어난 곳 이름(내 것, 그리고 '그 사람 마음'에 적은 그 사람의 것)으로 좌표 찾기</td><td>미국</td></tr>
 <tr><td>Resend</td><td>고객 지원 문의를 운영자 메일로 전달</td><td>미국</td></tr>
 </table>
 <p>해외로 보내는 정보는 위 일을 하는 데 필요한 만큼만, 앱을 쓰는 동안 암호화된 연결(HTTPS)로 전송합니다.</p>
@@ -45,7 +46,7 @@
 <h2>3. 보관과 삭제</h2>
 <ul>
 <li>계정 정보와 기록은 계정을 삭제할 때까지 보관합니다.</li>
-<li>앱의 <b>설정 › 계정 삭제</b>를 누르면 계정, 프로필(사주 정보 포함), 기록, 해석·사주 풀이 내역, 포인트, 페어 타로 연결과 세션(상대 쪽에 남은 내 닉네임 포함), 내 이메일로 온 초대, 푸시 토큰이 바로 지워집니다.</li>
+<li>앱의 <b>설정 › 계정 삭제</b>를 누르면 계정, 프로필(사주 정보 포함), 기록('그 사람 마음'에 등록한 사람 포함), 해석·사주 풀이 내역, 포인트, 페어 타로 연결과 세션(상대 쪽에 남은 내 닉네임 포함), 내 이메일로 온 초대, 푸시 토큰이 바로 지워집니다.</li>
 <li>페어 타로 초대에 적은 상대 이메일은 초대가 끝나면(수락·거절·7일 경과) 지웁니다.</li>
 <li>로그인 서비스(Supabase)의 보안 기록(접속 IP 등)은 보안을 위해 업체 정책에 따라 일정 기간 보관될 수 있습니다.</li>
 <li>고객 지원 문의는 답변과 분쟁 대응을 위해 계정과 분리해 1년간 보관한 뒤 지웁니다. 더 일찍 지우길 원하면 문의 이메일로 요청해 주세요.</li>
@@ -77,14 +78,15 @@
 <li><b>Saju details: birth time, solar or lunar (leap month), gender, birthplace (the city name you type, and its longitude and time zone for the time correction), and saju readings</b> — calculating your Four Pillars chart and writing its reading, and not charging twice for the same reading.</li>
 <li><b>Cards drawn, questions, readings, journal, points and purchases</b> — keeping and syncing your records, avoiding paying twice for the same question on the same day, and daily limits.</li>
 <li><b>Pair Tarot data</b> (partner links, each person's cards, the shared result) — making and delivering the two-person reading.</li>
+<li><b>Another person you add for "Their heart"</b> (their name or what you call them, your relationship, and for Saju their birth date, solar or lunar, birth time, gender and birthplace) — writing the reading of that person's heart. It is kept only in your account's records, never shown to that person or used for anything else. Please enter only what is needed.</li>
 <li><b>Push token and app language</b> — Pair Tarot notifications, and marketing notifications about events and benefits only if you opted in.</li>
 <li><b>Support messages, reply email, app version, and for bug reports your phone model and Android version</b> — answering you.</li>
 </ul>
 <p>The app does not access contacts, location, photos or files. It has no ad SDKs and never sells your data or uses it for advertising.</p>
 <h2>2. Processors</h2>
-<p>Supabase (sign-in, storage, server functions; region Australia (Sydney)), Anthropic Claude (writing card and saju readings: card names, question, nickname, birth date and the Four Pillars chart the server calculates, with gender, are sent; USA), Google Firebase Cloud Messaging (push delivery; USA), Google Sign-In (USA), Google geocoding on your phone (finding the coordinates of the birthplace you type in the Saju Room; USA), Resend (forwarding support messages; USA). Data is sent over HTTPS, only as needed for these tasks.</p>
+<p>Supabase (sign-in, storage, server functions; region Australia (Sydney)), Anthropic Claude (writing card and saju readings: card names, question, nickname, birth date and the Four Pillars chart the server calculates, with gender, are sent, and for "Their heart" also that person's name, your relationship and their chart, and your nickname (or your name if you have none); USA), Google Firebase Cloud Messaging (push delivery; USA), Google Sign-In (USA), Google geocoding on your phone (finding the coordinates of the birthplace you type in the Saju Room, yours or that of someone you add for "Their heart"; USA), Resend (forwarding support messages; USA). Data is sent over HTTPS, only as needed for these tasks.</p>
 <h2>3. Retention and deletion</h2>
-<p>Your account and records are kept until you delete your account. <b>Settings › Delete account</b> immediately deletes your account, profile (including saju details), records, readings and saju readings, points, Pair Tarot links and sessions (including your nickname on your partner's side), invites sent to your email, and push tokens. Partner emails entered for Pair Tarot invites are deleted once the invite ends (accepted, declined or after 7 days). The sign-in provider (Supabase) may keep security logs (such as IP addresses) for a limited time under its own policy. Support messages are kept apart from your account for one year to answer them, then deleted (ask us to delete them sooner). If you uninstalled the app, use the <a href="delete-account.html">account deletion request page</a>.</p>
+<p>Your account and records are kept until you delete your account. <b>Settings › Delete account</b> immediately deletes your account, profile (including saju details), records (including people you added for "Their heart"), readings and saju readings, points, Pair Tarot links and sessions (including your nickname on your partner's side), invites sent to your email, and push tokens. Partner emails entered for Pair Tarot invites are deleted once the invite ends (accepted, declined or after 7 days). The sign-in provider (Supabase) may keep security logs (such as IP addresses) for a limited time under its own policy. Support messages are kept apart from your account for one year to answer them, then deleted (ask us to delete them sooner). If you uninstalled the app, use the <a href="delete-account.html">account deletion request page</a>.</p>
 <h2>4. Your rights</h2>
 <p>You can ask to access, correct, delete or stop processing your data at any time at daisytarot.help@gmail.com.</p>
 <h2>5. Children</h2>
@@ -106,14 +108,15 @@
 <li><b>四柱推命の情報：生まれた時刻、陽暦・陰暦（閏月）、性別、出生地（入力した都市名と、時刻補正のための経度とタイムゾーン）、四柱推命の鑑定結果</b> — 命式の計算と鑑定文の作成、同じ鑑定に二重に料金がかからないようにするため。</li>
 <li><b>引いたカード、質問、解釈結果、記録（日記）、ポイントと購入履歴</b> — 記録の保管と同期、同じ日の同じ質問に二重に料金がかからないようにするため、1日の利用回数の管理。</li>
 <li><b>ペアタロットのデータ</b>（パートナーとのつながり、それぞれが選んだカード、共有された結果） — ふたり分の解釈の作成とお届け。</li>
+<li><b>「あの人の気持ち」に登録したほかの人の情報</b>（名前または呼び方、関係、四柱推命で見る場合は生年月日・陽暦/陰暦・生まれた時刻・性別・出生地） — その人の気持ちを読む解釈の作成。あなたのアカウントの記録にだけ保存され、その人に知らせたり、ほかの目的に使ったりすることはありません。ほかの人の情報は必要な分だけ入力してください。</li>
 <li><b>プッシュ通知トークンとアプリの言語</b> — ペアタロットの通知、および受信に同意した場合に限り、イベントや特典に関するマーケティング通知。</li>
 <li><b>サポートへのお問い合わせ内容、返信先メールアドレス、アプリのバージョン、不具合報告の場合はスマートフォンの機種と Android のバージョン</b> — お問い合わせへの回答。</li>
 </ul>
 <p>本アプリは連絡先、位置情報、写真、ファイルにアクセスしません。広告SDKを使用せず、データを販売したり広告に利用したりすることは一切ありません。</p>
 <h2>2. 処理委託先</h2>
-<p>Supabase（ログイン、データ保存、サーバー機能。リージョン：オーストラリア（シドニー））、Anthropic Claude（カードと四柱推命の解釈文の作成。カード名、質問、ニックネーム、生年月日、およびサーバーが計算した命式と性別が送信されます。米国）、Google Firebase Cloud Messaging（プッシュ通知の配信。米国）、Google ログイン（米国）、スマートフォン内蔵の Google ジオコーディング（四柱推命の部屋で入力した出生地の座標の検索。米国）、Resend（サポートへのお問い合わせの転送。米国）。データはこれらの業務に必要な範囲でのみ、HTTPS で送信されます。</p>
+<p>Supabase（ログイン、データ保存、サーバー機能。リージョン：オーストラリア（シドニー））、Anthropic Claude（カードと四柱推命の解釈文の作成。カード名、質問、ニックネーム、生年月日、およびサーバーが計算した命式と性別が送信されます。「あの人の気持ち」では、その人の名前、関係、命式と、あなたのニックネーム（ない場合は名前）も送信されます。米国）、Google Firebase Cloud Messaging（プッシュ通知の配信。米国）、Google ログイン（米国）、スマートフォン内蔵の Google ジオコーディング（四柱推命の部屋で入力した出生地（あなたのもの、および「あの人の気持ち」に登録した人のもの）の座標の検索。米国）、Resend（サポートへのお問い合わせの転送。米国）。データはこれらの業務に必要な範囲でのみ、HTTPS で送信されます。</p>
 <h2>3. 保管と削除</h2>
-<p>アカウントと記録は、アカウントを削除するまで保管します。<b>設定 › アカウント削除</b>を押すと、アカウント、プロフィール（四柱推命の情報を含む）、記録、解釈と四柱推命の鑑定結果、ポイント、ペアタロットのつながりとセッション（相手側に残るあなたのニックネームを含む）、あなたのメールアドレス宛ての招待、プッシュ通知トークンがすぐに削除されます。ペアタロットの招待で入力した相手のメールアドレスは、招待が終了した時点（承諾、辞退、または7日経過）で削除します。ログインサービス（Supabase）は、自社のポリシーに基づき、セキュリティログ（IPアドレスなど）を一定期間保管する場合があります。サポートへのお問い合わせは、回答のためにアカウントとは分けて1年間保管した後に削除します（より早い削除をご希望の場合はお知らせください）。アプリをアンインストールした場合は、<a href="delete-account.html">アカウント削除リクエストページ</a>をご利用ください。</p>
+<p>アカウントと記録は、アカウントを削除するまで保管します。<b>設定 › アカウント削除</b>を押すと、アカウント、プロフィール（四柱推命の情報を含む）、記録（「あの人の気持ち」に登録した人を含む）、解釈と四柱推命の鑑定結果、ポイント、ペアタロットのつながりとセッション（相手側に残るあなたのニックネームを含む）、あなたのメールアドレス宛ての招待、プッシュ通知トークンがすぐに削除されます。ペアタロットの招待で入力した相手のメールアドレスは、招待が終了した時点（承諾、辞退、または7日経過）で削除します。ログインサービス（Supabase）は、自社のポリシーに基づき、セキュリティログ（IPアドレスなど）を一定期間保管する場合があります。サポートへのお問い合わせは、回答のためにアカウントとは分けて1年間保管した後に削除します（より早い削除をご希望の場合はお知らせください）。アプリをアンインストールした場合は、<a href="delete-account.html">アカウント削除リクエストページ</a>をご利用ください。</p>
 <h2>4. 利用者の権利</h2>
 <p>ご自身のデータの開示、訂正、削除、処理の停止は、いつでも daisytarot.help@gmail.com までご請求いただけます。</p>
 <h2>5. 14歳未満の方</h2>

@@ -6,79 +6,160 @@
 <title>Daisy Tarot — una carta al día</title>
 <meta name="description" content="Tu carta de tarot del día, en una notificación a la hora que elijas. También Tarot Deep, Tarot en pareja y la Sala de Saju.">
 <meta property="og:title" content="Daisy Tarot — una carta al día"><meta property="og:description" content="Tu carta de tarot del día, en una notificación a la hora que elijas. También Tarot Deep, Tarot en pareja y la Sala de Saju.">
-<meta property="og:image" content="https://daisytarot.app/assets/card_01.webp"><meta property="og:type" content="website">
-<meta name="theme-color" content="#5B3FC4">
+<meta property="og:image" content="https://daisytarot.app/assets/og.jpg"><meta property="og:type" content="website">
+<meta name="theme-color" content="#F4F1FA">
 <link rel="icon" href="../assets/icon.png"><link rel="alternate" hreflang="ko" href="https://daisytarot.app/"><link rel="alternate" hreflang="en" href="https://daisytarot.app/en/"><link rel="alternate" hreflang="es" href="https://daisytarot.app/es/"><link rel="alternate" hreflang="ja" href="https://daisytarot.app/ja/"><link rel="alternate" hreflang="x-default" href="https://daisytarot.app/en/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
-<style>:root{--ink:#1E1A26;--soft:#5E5866;--line:#E7E0D6;--paper:#FBF8F2;--violet:#5B3FC4;--night:#1A1430;--gold:#F2C94C;--cream:#F4EEE4}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 'Noto Sans KR',system-ui,sans-serif;overflow-x:hidden}
-html:lang(ja) body{font-family:'Noto Sans JP','Noto Sans KR',system-ui,sans-serif}
-a{color:inherit}.w{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
-h1,h2{font-weight:900;letter-spacing:-.04em;margin:0}
-.hero{background:var(--violet);color:#fff;overflow:hidden}
-header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px;font-size:15px}
-header nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap;color:rgba(255,255,255,.8)}header nav a{text-decoration:none}header nav a:hover{color:#fff}
-.brand{font-weight:700;text-decoration:none;display:flex;gap:10px;align-items:center;font-size:17px}.brand img{width:30px;height:30px;border-radius:9px}
-.langs{display:flex;gap:10px;font-size:13px;padding-left:14px;border-left:1px solid rgba(255,255,255,.3)}.langs a[aria-current]{color:#fff;font-weight:700;text-decoration:underline}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.hero .split{min-height:600px;padding-top:24px}
-h1{font-size:84px;line-height:1.05}
-.hero p{margin:28px 0 36px;font-size:19px;color:rgba(255,255,255,.88);max-width:28em}
-.play{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;text-decoration:none;padding:12px 22px 12px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.35)}
-.play svg{flex:none}.play span{display:flex;flex-direction:column;line-height:1.2;font-size:19px;font-weight:700}.play small{font-size:11px;font-weight:400;opacity:.85}
-.small{font-size:14px;color:rgba(255,255,255,.72);margin-top:18px}
-.stage{position:relative;align-self:end;height:620px}
-.device{position:absolute;width:320px;padding:11px;border-radius:52px;background:#0E0B16;box-shadow:inset 0 0 0 2px #2B2638,0 60px 90px -30px rgba(10,5,40,.75)}
-.device video,.device img{display:block;width:100%;height:auto;border-radius:42px}
-.hero .device{left:12%;top:40px;transform:perspective(1800px) rotateY(-20deg) rotateX(8deg) rotate(10deg)}
-.block{overflow:hidden}.block .split{min-height:560px}
-.block h2{font-size:60px;line-height:1.12}.block p{margin:24px 0 0;font-size:19px;max-width:24em}
-.block .stage{height:520px}.block .device{width:290px;left:50%;top:70px;transform:translateX(-50%) rotate(-7deg)}
-.block.flip .device{transform:translateX(-50%) rotate(7deg)}.block.flip .split > div:first-child{order:2}
-.cream{background:var(--cream)}.night{background:var(--night);color:#fff}.night p{color:rgba(255,255,255,.82)}.gold{background:var(--gold)}.pink{background:#F7DCE6}
-.cap{font-size:13px;color:rgba(255,255,255,.7);margin-top:14px}
-section.more{padding-top:96px;padding-bottom:96px}
-h2.sm{font-size:36px;margin-bottom:28px}
-.faq{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.faq div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 26px}
-.faq h3{margin:0 0 8px;font-size:17px}.faq p{margin:0;color:var(--soft);font-size:15px}.faq a{color:var(--violet)}
-.log{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid #D9CEF5}
-.log li{position:relative;padding:4px 0 26px}
-.log li:before{content:"";position:absolute;left:-33px;top:11px;width:12px;height:12px;border-radius:50%;background:var(--violet);box-shadow:0 0 0 4px #EEE8FD}
-.log b{display:block;font-variant-numeric:tabular-nums;font-size:15px}.log span{color:var(--soft)}
-footer{background:var(--night);color:rgba(255,255,255,.72);font-size:14px}
-footer .w{padding-top:36px;padding-bottom:48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}footer nav{display:flex;gap:18px}
-@media (max-width:860px){h1{font-size:52px}.block h2{font-size:40px}.split{grid-template-columns:1fr;gap:12px}
-.hero .split{padding-top:8px}.hero .stage{height:470px}.hero .device{width:250px;left:50%;top:30px;transform:translateX(-50%) perspective(1800px) rotateY(-16deg) rotate(8deg)}
-.block .split{padding-top:72px}.block .stage{height:420px}.block .device{width:240px;top:40px}.block.flip .split > div:first-child{order:0}
-.faq{grid-template-columns:1fr}section.more{padding-top:64px;padding-bottom:64px}header nav .sec{display:none}}</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@28..96,500&text=DAISYTRO%20&display=swap" rel="stylesheet">
+<style>:root{--ink:#17161C;--sub:#5F5A75;--violet:#5B47B8;--page:#F4F1FA;--r:36px}
+@font-face{font-family:brush;src:url(../assets/brush.ttf);font-display:swap}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--page);color:var(--ink);font:17px/1.7 'Noto Sans KR',system-ui,sans-serif;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word}
+body[lang=ja],:lang(ja){word-break:auto-phrase}
+img{display:block;max-width:100%;height:auto}a{color:inherit}h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid var(--violet);outline-offset:4px}
+.stage{position:relative;overflow:hidden;margin:14px;border-radius:var(--r);isolation:isolate}
+h1,h2{font-weight:700;letter-spacing:-.045em;line-height:1.18;text-wrap:balance}h1{font-size:clamp(36px,min(4.3vw,6.4vh),64px)}h2{font-size:clamp(34px,4.2vw,60px)}h2 i{font-style:normal;opacity:.62}
+/* liquid glass, as in the app: almost clear, thick bright rim, light caught at two corners */
+.glass{position:relative;background:linear-gradient(125deg,#ffffff57,#ffffff14 42%,#ffffff0d 62%,#ffffff3d);box-shadow:inset 0 0 0 1px #ffffff52,inset 2px 2px 3px -1px #fff,inset -2px -2px 3px -1px #ffffffd9,inset 0 0 22px #ffffff57,inset 0 -14px 24px -14px #ffffff80,0 20px 44px #2c235a2e;-webkit-backdrop-filter:blur(9px) saturate(1.4) brightness(1.05);backdrop-filter:blur(9px) saturate(1.4) brightness(1.05)}
+/* clear glass balls; the coloured ones sit behind the panels so there is something to see through them */
+.orb{position:absolute;z-index:2;left:var(--x);top:var(--y);width:var(--d);aspect-ratio:1;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 32% 24%,#fffffff2 0 3%,#ffffff73 7%,transparent 19%),radial-gradient(circle at 70% 80%,#ffffffa6,transparent 24%),radial-gradient(circle,transparent 40%,var(--c,#ffffff40) 82%,#ffffffb8 98%),linear-gradient(color-mix(in srgb,var(--c,#ffffff1a) 45%,transparent) 0 0);box-shadow:inset 0 0 0 1px #ffffff99,inset -8px -12px 26px var(--c,#ffffff59),inset 8px 10px 22px #ffffff73,0 24px 44px #2c235a33;-webkit-backdrop-filter:blur(2px) saturate(1.6) brightness(1.1);backdrop-filter:blur(2px) saturate(1.6) brightness(1.1);animation:bob var(--t,10s) ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(-16px)}}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:56px;padding:0 26px;border-radius:99px;font-weight:700;font-size:16px;text-decoration:none;background:#fff;color:var(--ink)}
+.pill.glass{background:linear-gradient(125deg,#ffffff8c,#ffffff33 45%,#ffffff70)}.pill.store{gap:11px;padding:0 22px 0 18px;background:#1E1A2E;color:#fff;justify-content:flex-start;font-size:18px;line-height:1.2;letter-spacing:-.02em;white-space:nowrap}.store svg{flex:none}.store small{display:block;font-size:11px;font-weight:500;letter-spacing:0}.pill.soon{background:#1e1a2eb8}
+/* hero */
+.hero{height:calc(100svh - 28px);min-height:640px;max-height:980px;background:radial-gradient(60% 60% at 50% 62%,#fff6dc,#ffe3b8 38%,transparent 72%),linear-gradient(180deg,#9fb4f2,#c9b8f4 34%,#f6bfd2 66%,#ffd9a8)}
+header{position:relative;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:22px 30px;font-size:15px;font-weight:500}
+.brand{display:inline-flex;gap:10px;align-items:center;font-weight:700;text-decoration:none;justify-self:start}.brand img{width:32px;height:32px;border-radius:9px}
+header nav{display:flex;gap:2px;padding:5px;border-radius:99px}header nav a{padding:8px 16px;border-radius:99px;text-decoration:none;border:1px solid transparent}header nav a:hover{background:#ffffff73}
+.langs{justify-self:end;display:flex;gap:2px;font-size:13.5px;padding:4px;border-radius:99px}.langs a{padding:5px 11px;border-radius:99px;text-decoration:none}.langs a[aria-current]{background:#fff;font-weight:700}
+.word{position:absolute;z-index:0;left:0;right:0;top:9.5%;text-align:center;font:500 15.6vw/1 'Bodoni Moda',Didot,serif;letter-spacing:-.035em;white-space:nowrap;color:transparent;background:linear-gradient(180deg,#fffffff2 12%,#ffffff1f 86%);-webkit-background-clip:text;background-clip:text;user-select:none}
+.sun{position:absolute;z-index:1;left:50%;bottom:0;height:80%;aspect-ratio:.82;transform:translateX(-50%)}
+.slab{position:absolute;left:20%;bottom:14%;width:57%;padding:13px;border-radius:30px;transform:rotate(-5deg)}.slab .card{width:100%;border-radius:19px;box-shadow:0 0 0 1px #ffffffb3}
+.sun .fig{position:absolute;left:-1%;bottom:-4%;width:100%;-webkit-mask-image:linear-gradient(#000 74%,transparent 97%),linear-gradient(90deg,transparent,#000 9%);mask-image:linear-gradient(#000 74%,transparent 97%),linear-gradient(90deg,transparent,#000 9%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.card{border-radius:14px;box-shadow:0 0 0 5px #fffdf8,0 40px 70px #2c235a59}
+.intro{position:absolute;z-index:3;left:44px;bottom:44px;width:min(400px,31%)}.intro p{margin:18px 0 26px;font-size:16.5px;color:#37324a}
+.cta{display:flex;gap:10px;flex-wrap:wrap}.req{font-size:13px;line-height:1.55;color:#4a4560;margin-top:16px}
+.tiles{position:absolute;z-index:3;right:34px;bottom:34px;display:grid;gap:12px;width:min(330px,27%)}
+.tile{display:flex;align-items:center;gap:16px;padding:16px;border-radius:26px;text-decoration:none;line-height:1.4;transition:transform .25s}.tile:hover{transform:translateY(-4px)}
+.tile img{width:58px;height:58px;flex:none}.tile b{display:block;font-size:18px}.tile span span{font-size:14px;color:#332e47}
+/* draw */
+.draw{height:min(860px,100svh);min-height:680px;color:#fff;text-align:center;background:linear-gradient(180deg,#5b4a8f66,#a45f8f33 45%,#2a1f4fb3),url(../assets/dusk.webp) center/cover #6b5590}
+.msg{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);width:min(560px,86%);text-shadow:0 2px 24px #2a1f4f99}
+.msg p{margin-top:16px;font-size:18px}.msg .pill{margin-top:22px;border:0;font-family:inherit;cursor:pointer;text-shadow:none}.msg h2 small{display:block;font-size:.42em;letter-spacing:0;opacity:.85;margin-bottom:10px}
+.fl{position:absolute;left:var(--x);top:var(--y);width:var(--w);animation:float var(--t,9s) ease-in-out infinite alternate;pointer-events:none}
+.fl.back{filter:blur(1.5px);opacity:.9}
+@keyframes float{from{transform:translateY(-10px) rotate(var(--a))}to{transform:translateY(12px) rotate(calc(var(--a) + 3deg))}}
+button.fl{padding:0;border:0;background:none;cursor:pointer;perspective:900px;pointer-events:auto;z-index:1;border-radius:12px}button.fl:hover{z-index:3}
+.flip{display:block;position:relative;transition:transform .8s cubic-bezier(.3,.8,.3,1);transform-style:preserve-3d}.flip img{width:100%;border-radius:10px;box-shadow:0 0 0 3px #fffdf8,0 24px 50px #1a143d80;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip img+img{position:absolute;inset:0;transform:rotateY(180deg)}.on .flip{transform:rotateY(180deg)}.picked button.fl:not(.on){opacity:.55}
+.msg.res{left:46%;transform:translateY(-50%);width:min(420px,34%);padding:30px 32px;border-radius:32px;text-align:left}.res h2{font-size:46px}.msg.res p{font-size:16.5px;margin-top:12px}.res .kw{opacity:.85}.res b{display:block;font-size:20px;margin-top:14px;line-height:1.4}.res small{display:block;margin-top:16px;opacity:.8}
+button.fl{transition:opacity .5s,translate .9s cubic-bezier(.3,.8,.2,1),scale .9s cubic-bezier(.3,.8,.2,1)}button.fl.on{z-index:4}
+/* how a card is drawn: the scroll moves it (vars set by HOW_JS); without scripts or with reduced motion it stands at the end */
+.how{--m:1;--f:1;--w:1;--o:1;--u:1}.how.live{height:500vh}.how .stage{height:calc(100svh - 28px);min-height:620px;background:linear-gradient(160deg,#dfe5ff,#e9e0fb 50%,#fbe3ec)}.how.live .stage{position:sticky;top:14px}
+.wash{position:absolute;inset:-18%;z-index:-1;opacity:var(--w);background:url(../assets/card_17.webp) center/cover;filter:blur(70px) saturate(1.25) brightness(1.25)}.wash+.wash{inset:0;filter:none;background:linear-gradient(100deg,#ffffff8c,#ffffff1a 45%,#ffffff59)}
+.how .cap{position:absolute;left:52px;top:50%;translate:0 -50%;width:min(400px,29%);opacity:0;transform:translateY(26px);transition:opacity .45s,transform .6s cubic-bezier(.2,.8,.2,1)}.cap.on{opacity:1;transform:none}.cap.past{transform:translateY(-26px)}.cap h2{font-size:clamp(32px,3.6vw,54px)}.cap p{margin-top:16px;color:#37324a}
+.now{position:absolute;left:50%;top:50%;width:430px;margin:-70px 0 0 -215px;height:140px;padding:0 26px 0 128px;border-radius:34px;display:flex;flex-direction:column;justify-content:center;line-height:1.45;opacity:calc(1 - var(--m)*2.4);transform:scale(calc(1 - var(--m)*.12))}.now b{font-size:18px}.now small{font-size:14px;color:#37324a}
+.turn{--s:calc(.24 + .76*var(--m));position:absolute;left:50%;top:50%;width:min(330px,38vh,24vw);aspect-ratio:.581;translate:calc(-50% - 148px*(1 - var(--m)) - 40px*var(--o)) -50%;scale:var(--s);perspective:1400px;z-index:2}
+.turn .flip{height:100%;transition:none;transform:rotateY(calc(180deg*var(--f))) rotateZ(calc(-4deg*(1 - var(--f))*var(--m)))}.turn .flip img{height:100%;border-radius:20px}
+.sheet{position:absolute;z-index:1;right:40px;top:50%;width:min(480px,35%);max-height:calc(100% - 48px);overflow:hidden;padding:32px 34px;border-radius:36px;opacity:var(--o);transform:translateY(calc(-50% + 90px*(1 - var(--o))));line-height:1.6}
+.sheet h3{font-size:46px;letter-spacing:-.04em;line-height:1.2}.sheet .kw{font-size:14.5px;color:#37324a;margin-top:4px}.sheet>b{display:block;font-size:19px;margin:12px 0 4px}.sheet dt{color:#4c39a8;font-weight:700;font-size:14.5px;margin-top:14px}.sheet dd{margin:2px 0 0;font-size:15px;color:#221e33}.sheet dl{margin:0}
+/* features *//* features */
+.row{display:grid;grid-template-columns:1fr 1fr}.row .stage{min-height:740px}.row .stage+.stage{margin-left:0}
+.pad{padding:56px 52px}.pad p{margin-top:16px;max-width:27em;color:var(--sub)}.dark{color:#fff}.dark .pad p{color:#ffffffd1}
+.ph{width:336px;padding:12px;border-radius:55px}.ph img{width:100%;border-radius:43px}
+.how .orb,.wide .orb,.faq .orb{z-index:0}.cap,.pad,.more h2{position:relative;z-index:2}
+.decks{background:radial-gradient(70% 60% at 80% 90%,#ffd58a,transparent),radial-gradient(70% 60% at 10% 80%,#a9dcf5,transparent),#fff4dc}
+.fan{position:absolute;left:71%;bottom:90px;width:0}.fan img{position:absolute;bottom:0;width:250px;max-width:none;margin-left:-125px;transform-origin:50% 120%;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.fan img:nth-child(1){transform:rotate(-24deg)}.fan img:nth-child(2){z-index:1;bottom:16px}.fan img:nth-child(3){transform:rotate(24deg)}.decks:hover .fan img:nth-child(1){transform:rotate(-29deg)}.decks:hover .fan img:nth-child(3){transform:rotate(29deg)}
+.wide{min-height:760px;display:grid;grid-template-columns:1fr 1fr;align-items:center}.wide .pad{padding:72px 40px 72px 72px;position:relative;z-index:2}
+.wide .ph{position:absolute;z-index:1;top:84px}
+.deep{background:radial-gradient(50% 60% at 72% 40%,#a855f7,transparent),linear-gradient(160deg,#180634,#3a1286 55%,#7c3df0)}.deep .ph{right:12%}.deep .fig{position:absolute;z-index:3;right:calc(12% + 250px);bottom:-30px;width:300px;filter:drop-shadow(0 30px 40px #12042ccc)}
+.ask{display:inline-block;margin-top:30px;padding:18px 24px;border-radius:26px 26px 26px 6px;font-weight:500;line-height:1.5}
+.pair{background:radial-gradient(50% 70% at 20% 40%,#cfe0ff,transparent),radial-gradient(50% 70% at 90% 80%,#ffd3dd,transparent),#eef0fb}.pair .pad{grid-column:2;padding-left:90px}.pair .ph{left:14%}.duo{position:absolute;z-index:3;left:calc(14% + 250px);bottom:60px;width:190px}.duo .card{transform:rotate(-7deg)}.duo .card+.card{position:absolute;left:62%;top:20%;transform:rotate(8deg)}
+.saju{background:radial-gradient(70% 50% at 90% 0,#f6d9a8,transparent),#f7ead6;color:#2a1c10}.saju .pad p{color:#6b5642}.han{position:absolute;left:430px;right:20px;top:330px;display:grid;grid-template-columns:repeat(2,1fr);justify-items:center;font:min(84px,6vw)/1.12 brush,serif}
+.saju .ph,.zodiac .ph{position:absolute;left:52px;top:290px}
+.zodiac{background:#05041a}.zodiac .ph{left:50%;margin-left:-168px}
+.more{max-width:1080px;margin:0 auto;padding:110px 28px 0}.more h2{font-size:36px;margin-bottom:28px}
+.faq{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.faq div{border-radius:26px;padding:26px}.more{position:relative}.faq{position:relative}.faq div{z-index:1;background:linear-gradient(125deg,#ffffffb3,#ffffff59 45%,#ffffff8c)}.faq h3{font-size:18px;margin-bottom:8px}.faq p{font-size:15.5px;color:var(--sub)}.faq a{color:var(--violet)}
+.log{list-style:none;margin:0;padding:0}.log li{display:grid;grid-template-columns:200px 1fr;font-size:16px;gap:20px;padding:20px 0;border-top:1px solid #dcd5ec}.log span{color:var(--sub)}
+footer{max-width:1080px;margin:90px auto 0;padding:26px 28px 44px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--sub)}footer nav{display:flex;gap:18px}
+@media (max-width:1100px){header{grid-template-columns:1fr auto}header nav{display:none}.msg.res{left:51%}h1{font-size:36px}.how .cap{width:27%}.fan img{width:200px;margin-left:-100px}.wide .ph{width:290px}.deep .fig{right:calc(6% + 200px);width:230px}.deep .ph{right:6%}.pair .ph{left:6%}.duo{left:calc(6% + 210px);width:140px}}
+@media (max-height:780px),(max-width:1100px){.sheet{padding:24px 28px}.sheet h3{font-size:36px}.sheet dd{font-size:14px;line-height:1.5}.sheet dt{margin-top:9px}.sheet>b{margin-top:6px}}
+@media (max-width:860px){:root{--r:28px}.stage{margin:8px}.row{grid-template-columns:1fr}.row .stage{min-height:600px}.row .stage+.stage{margin-left:8px}
+header{padding:16px}.langs a{padding:5px 8px}.langs{font-size:12.5px}
+.cta{gap:8px}.pill.store{padding:0 14px 0 12px;gap:8px;font-size:16px}.store small{font-size:10.5px}h1{font-size:40px}.hero{height:auto;max-height:none;min-height:0;padding-bottom:16px}.word{font-size:23vw;line-height:.86;top:78px;white-space:normal}.sun{position:relative;height:auto;width:min(94%,400px);left:auto;margin:92px auto 0;transform:none}
+.intro{position:relative;left:auto;bottom:auto;width:auto;padding:0 18px;margin-top:-34px}.intro p{margin:14px 0 20px}.tiles{position:relative;right:auto;bottom:auto;width:auto;margin:26px 10px 0;gap:8px}
+.brand{font-size:0;gap:0}.hero>.orb:nth-of-type(n+3),.how .orb:first-of-type,.draw .orb:nth-of-type(-n+2),.faq .orb:first-of-type{display:none}.hero>.orb:first-of-type{top:auto;bottom:230px;left:auto;right:-30px}.hero>.orb:nth-of-type(2){top:auto;bottom:40px;left:-20px}.how .orb:nth-of-type(3){top:30%}.wide .orb{translate:0 210px}.draw{height:830px;min-height:0}.msg.res{left:50%;top:296px;transform:translateX(-50%);width:calc(100% - 32px);padding:22px 24px}.res h2{font-size:34px}.msg.res p{font-size:15.5px;margin-top:8px}.res b{font-size:18px;margin-top:10px}.res small{margin-top:10px}
+.how .stage{height:calc(100svh - 16px)}.how.live .stage{top:8px}.how .cap{left:26px;right:26px;top:34px;translate:none;width:auto}.cap p{margin-top:8px;font-size:15.5px;line-height:1.5}.cap h2{font-size:32px}
+.now{width:calc(100% - 28px);margin-left:calc(-50% + 14px);padding-left:112px}.now b{font-size:16.5px}.turn{width:min(250px,32vh);--s:calc(.3 + .7*var(--m) - .62*var(--o));top:calc(50% + 4%*var(--m) - 19svh*var(--o));translate:calc(-50% - (50vw - 78px)*(1 - var(--m))) -50%}
+.sheet{right:12px;left:12px;width:auto;top:auto;bottom:12px;z-index:3;max-height:calc(54svh + (46svh - 46px)*var(--u));padding:22px 24px;transform:translateY(calc(110px*(1 - var(--o))));--k:linear-gradient(#000 calc(82% + 18%*var(--u)),transparent calc(100% + 20%*var(--u)));-webkit-mask-image:var(--k);mask-image:var(--k);background:rgba(255,255,255,calc(.25 + .4*var(--u)))}.sheet h3{font-size:32px}.sheet dd{font-size:14.5px;line-height:1.5}.sheet>b{font-size:17px;margin:6px 0 0}.sheet dt{margin-top:9px}.pad,.wide .pad{padding:40px 26px 0}.wide{display:block;min-height:800px}.wide .ph{top:auto;bottom:-190px;width:280px}
+.deep .ph{right:18px}.deep .fig{right:auto;left:-26px;width:190px;bottom:-14px}.pair .ph{left:18px}.duo{left:auto;right:76px;width:120px;bottom:40px}
+.wide.decks{min-height:640px}.fan{left:50%;bottom:56px}.fan img{width:160px;margin-left:-80px}.saju .ph,.zodiac .ph{left:50%;margin-left:-150px;width:300px;top:290px}.han{display:none}
+.faq{grid-template-columns:1fr}.more{padding-top:72px}.log li{grid-template-columns:1fr;gap:4px}}
+@media (max-width:860px) and (max-height:700px){.how .cap{top:22px}.cap h2{font-size:26px}.cap p{font-size:14px}.sheet{padding:18px 20px}.sheet h3{font-size:26px}.sheet dd{font-size:13.5px}.sheet dt{margin-top:6px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.fl{transform:rotate(var(--a))}}</style>
 </head>
 <body>
-<div class="hero" id="top">
-<header class="w">
+<div class="stage hero" id="top">
+<header>
   <a class="brand" href="#top"><img src="../assets/icon.png" alt="">Daisy Tarot</a>
-  <nav aria-label="Daisy Tarot"><a class="sec" href="#rooms">Pantallas</a><a class="sec" href="#faq">Preguntas</a><a class="sec" href="#log">Novedades</a><a href="mailto:daisytarot.help@gmail.com">Contacto</a>
-    <span class="langs" role="group" aria-label="Idioma"><a href="../" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('dt-lang','ko')}catch(e){}">한국어</a><a href="../en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dt-lang','en')}catch(e){}">English</a><a href="../es/" hreflang="es" lang="es" onclick="try{localStorage.setItem('dt-lang','es')}catch(e){}" aria-current="true">Español</a><a href="../ja/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('dt-lang','ja')}catch(e){}">日本語</a></span></nav>
+  <nav class="glass" aria-label="Daisy Tarot"><a href="#how">Pantallas</a><a href="#faq">Preguntas</a><a href="#log">Novedades</a><a href="mailto:daisytarot.help@gmail.com">Contacto</a></nav>
+  <span class="langs glass" role="group" aria-label="Idioma"><a href=".././" hreflang="ko" lang="ko" onclick="try{localStorage.setItem('dt-lang','ko')}catch(e){}">한국어</a><a href="../en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dt-lang','en')}catch(e){}">English</a><a href="../es/" hreflang="es" lang="es" onclick="try{localStorage.setItem('dt-lang','es')}catch(e){}" aria-current="true">Español</a><a href="../ja/" hreflang="ja" lang="ja" onclick="try{localStorage.setItem('dt-lang','ja')}catch(e){}">日本語</a></span>
 </header>
-<div class="w split">
-  <div>
-    <h1>Una carta al día.<br>Daisy Tarot.</h1>
-    <p>Cuando llega el aviso a la hora que elegiste, gira una carta. La carta del día es gratis y no necesita cuenta. Los días con más dudas, entra en Tarot Deep o en la Sala de Saju.</p>
-    <a class="play" href="https://play.google.com/store/apps/details?id=com.daisytarot.app"><svg width="26" height="28" viewBox="0 0 24 26" aria-hidden="true"><path d="M3 2.5v21l17-10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span><small>DISPONIBLE EN</small>Google Play</span></a>
-    <div class="small">Android 8.0 o superior · 한국어, English, Español, 日本語 · estamos preparando la versión para iPhone</div>
-  </div>
-  <div class="stage"><div class="device"><img src="../assets/shot_today.jpg" alt="Gírala desde el aviso" width="540" height="1200"></div></div>
+<div class="word" aria-hidden="true">DAISY TAROT</div>
+<div class="sun"><div class="slab glass"><img src="../assets/card_19.webp" class="card" alt="El Sol" width=480 height=826></div><img src="../assets/fig_sun.webp" class="fig" alt="" width=1000 height=1348></div>
+<div class="intro"><h1>Una carta al día,<br>tu tarot diario</h1><p>Cuando llega el aviso a la hora que elegiste, gira una carta. La carta del día es gratis y no necesita cuenta.</p>
+  <div class="cta"><a class="pill store" href="https://play.google.com/store/apps/details?id=com.daisytarot.app"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#EA4335" d="M3.6 1.8c.4-.2.8-.2 1.2.1l12.3 7L13.8 12z"/><path fill="#FBBC04" d="m17.1 8.9 3.7 2.1c.8.5.8 1.5 0 2l-3.7 2.1L13.8 12z"/><path fill="#34A853" d="m13.8 12 3.3 3.1-12.3 7c-.4.3-.8.3-1.2.1z"/></svg><span><small>DISPONIBLE EN</small>Google Play</span></a><span class="pill store soon"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Próximamente</small>App Store</span></span><a class="pill glass" href="#draw">Probar una carta</a></div>
+  <div class="req">Android 8.0 o superior · 한국어, English, Español, 日本語 · la versión para iPhone está en pruebas</div></div>
+<i class="orb" style="--x:71%;--y:57%;--d:clamp(90px,10vw,150px);--t:11s;--c:#7c5cf0b3"></i><i class="orb" style="--x:90.5%;--y:76%;--d:clamp(80px,9vw,130px);--t:9s;--c:#f0609acc"></i><i class="orb" style="--x:29%;--y:24%;--d:clamp(60px,7.5vw,112px);--t:12s"></i><i class="orb" style="--x:67.5%;--y:20%;--d:clamp(44px,4vw,60px);--t:9s"></i>
+<div class="tiles"><a class="tile glass" href="#deep"><img src="../assets/pin_deep.webp" class="" alt=""><span><b>Tarot Deep</b><span>Una pregunta, tres cartas</span></span></a><a class="tile glass" href="#pair"><img src="../assets/pin_pair.webp" class="" alt=""><span><b>Tarot en pareja</b><span>Cartas que sacan juntos</span></span></a><a class="tile glass" href="#saju"><img src="../assets/pin_saju.webp" class="" alt=""><span><b>Sala de Saju</b><span>Tu nacimiento en ocho caracteres</span></span></a></div>
 </div>
+<main>
+<section class="how" id="how"><div class="stage"><div class="wash"></div><div class="wash"></div>
+  <div class="cap"><h2><i>Tu carta llega</i><br>a tu hora</h2><p>En un aviso o en el widget, sin abrir la app.</p></div><div class="cap"><h2><i>La tocas</i><br>y se gira</h2><p>Una carta para hoy, de entre 78.</p></div><div class="cap"><h2><i>Sus colores</i><br>llenan la pantalla</h2><p>El inicio cambia con cada carta.</p></div><div class="cap on"><h2><i>Y te lee</i><br>el día</h2><p>El significado de la carta, y luego amor, trabajo y dinero.</p></div>
+  <i class="orb" style="--x:38%;--y:14%;--d:110px;--t:11s;--c:#7c5cf080"></i><i class="orb" style="--x:57%;--y:72%;--d:150px;--t:9s;--c:#f0609a80"></i><i class="orb" style="--x:91%;--y:8%;--d:120px;--t:12s;--c:#7c5cf066"></i>
+  <div class="now glass"><b>Tu carta de hoy ya está aquí</b><small>Toca la carta para descubrir la de hoy</small></div>
+  <div class="turn"><span class="flip"><img src="../assets/card_back.webp" class="" alt="" loading=lazy><img src="../assets/card_17.webp" class="" alt="La Estrella" loading=lazy></span></div>
+  <div class="sheet glass"><h3>La Estrella</h3><div class="kw">#esperanza #fe #inspiración</div><b>Vuelve a brillar la esperanza</b>
+    <dl><dt>Significado de la carta</dt><dd>La Estrella anuncia calma después de la tormenta y una renovada confianza en la vida. Es una carta de sanación, claridad interior y guía espiritual; te recuerda que todavía hay luz y que el futuro puede abrirse de forma suave y favorable. También invita a confiar en tu esencia y en tus dones naturales.</dd><dt>Amor y vínculos</dt><dd>En el amor, trae sinceridad, ternura y una conexión más limpia y esperanzadora.</dd><dt>Trabajo</dt><dd>En el trabajo, favorece la inspiración, los proyectos creativos y la confianza en un progreso estable.</dd><dt>Dinero</dt><dd>Aún no hay grandes cambios, pero todo se va recuperando. Vuelve a empezar con metas pequeñas.</dd></dl></div>
+</div></section>
+<section class="stage draw" id="draw" data-note="En la app, la carta del día sale de las 78" data-cards="[[&quot;El Loco&quot;, &quot;Da un primer paso ligero&quot;, &quot;#Comienzo #Libertad #Ilusión&quot;, &quot;Deja los cálculos a un lado y da un paso hacia lo que te atrae. Puedes empezar sin tenerlo todo listo.&quot;, &quot;../assets/card_00.webp&quot;], [&quot;El Ermitaño&quot;, &quot;Mira hacia dentro&quot;, &quot;#Reflexión #Silencio #Sabiduría&quot;, &quot;Tómate un rato a solas. Cuando el ruido baja, se oye tu propio corazón.&quot;, &quot;../assets/card_09.webp&quot;], [&quot;La Estrella&quot;, &quot;Vuelve a brillar la esperanza&quot;, &quot;#Esperanza #Sanación #Inspiración&quot;, &quot;Si últimamente te has sentido sin fuerzas, hoy es un buen día para recuperar el aliento. Una pequeña ilusión cambiará tu día más que un gran giro. Empieza por lo más ligero de lo que has ido aplazando. Al anochecer tendrás la mente mucho más clara.&quot;, &quot;../assets/card_17.webp&quot;], [&quot;La Luna&quot;, &quot;Avanza despacio en la niebla&quot;, &quot;#Incertidumbre #Intuición #Sueños&quot;, &quot;No dejes crecer la preocupación por lo que aún no está claro. Un sueño o una corazonada esta noche puede darte una pista.&quot;, &quot;../assets/card_18.webp&quot;], [&quot;El Sol&quot;, &quot;Muéstrate, no te escondas&quot;, &quot;#Vitalidad #Logro #Sinceridad&quot;, &quot;Hoy tu energía se dirige hacia fuera. Si hay algo que querías decir, dilo con claridad y alegría. Reconoce incluso un pequeño logro y el día brillará más. Unos minutos de sol te darán energía para rato.&quot;, &quot;../assets/card_19.webp&quot;], [&quot;El Mundo&quot;, &quot;Cierra bien una etapa&quot;, &quot;#Plenitud #Logro #Viaje&quot;, &quot;Buen día para terminar aquello por lo que tanto has luchado. Felicítate por acabar y se abrirá la siguiente puerta.&quot;, &quot;../assets/card_21.webp&quot;]]">
+  <img style="--x:66%;--y:6%;--w:max(15%,120px);--a:-6deg;--t:12s" src="../assets/fig_fool.webp" class="fl" alt="" loading=lazy>
+  <img style="--x:66%;--y:64%;--w:max(12%,100px);--a:3deg;--t:13s" src="../assets/fig_hermit.webp" class="fl back" alt="" loading=lazy>
+  <button class="fl" style="--x:7%;--y:12%;--w:max(11%,74px);--a:-12deg;--t:9s" aria-label="Probar una carta 1"><span class="flip"><img src="../assets/card_back.webp" class="" alt="" loading=lazy><img alt=""></span></button><button class="fl" style="--x:25%;--y:4%;--w:max(8%,74px);--a:9deg;--t:11s" aria-label="Probar una carta 2"><span class="flip"><img src="../assets/card_back.webp" class="" alt="" loading=lazy><img alt=""></span></button><button class="fl" style="--x:83%;--y:9%;--w:max(10%,74px);--a:11deg;--t:10s" aria-label="Probar una carta 3"><span class="flip"><img src="../assets/card_back.webp" class="" alt="" loading=lazy><img alt=""></span></button><button class="fl" style="--x:5%;--y:62%;--w:max(9%,74px);--a:8deg;--t:12s" aria-label="Probar una carta 4"><span class="flip"><img src="../assets/card_back.webp" class="" alt="" loading=lazy><img alt=""></span></button><button class="fl" style="--x:27%;--y:76%;--w:max(8%,74px);--a:-9deg;--t:10s" aria-label="Probar una carta 5"><span class="flip"><img src="../assets/card_back.webp" class="" alt="" loading=lazy><img alt=""></span></button><button class="fl" style="--x:84%;--y:60%;--w:max(11%,74px);--a:-8deg;--t:9s" aria-label="Probar una carta 6"><span class="flip"><img src="../assets/card_back.webp" class="" alt="" loading=lazy><img alt=""></span></button>
+  <i class="orb" style="--x:20%;--y:42%;--d:clamp(60px,8vw,120px);--t:12s;--c:#ffb7d580"></i><i class="orb" style="--x:75%;--y:46%;--d:clamp(44px,5vw,76px);--t:9s;--c:#b9a4ff80"></i><i class="orb" style="--x:50%;--y:83%;--d:clamp(40px,4.5vw,68px);--t:11s"></i><i class="orb" style="--x:47%;--y:7%;--d:clamp(36px,3.5vw,52px);--t:10s;--c:#ffd9a880"></i>
+  <div class="msg" aria-live="polite"><h2><i>Toca la carta</i><br>que te llama</h2><p>Una de las seis que flotan aquí</p></div>
+</section>
+<section class="stage wide deep dark" id="deep"><div class="pad"><h2><i>Una pregunta,</i><br>tres cartas</h2><p>Escribe tu pregunta y saca tres. Las cartas se leen juntas, como una sola respuesta.</p><div class="ask glass">Me han ofrecido otro trabajo.<br>¿Es buen momento para cambiar?</div></div><i class="orb" style="--x:62%;--y:12%;--d:150px;--t:11s;--c:#f0609a99"></i><i class="orb" style="--x:87%;--y:58%;--d:210px;--t:9s;--c:#c9b0ff80"></i>
+  <div class="ph glass"><img src="../assets/deepresult_es.webp" class="" alt="Una pregunta, tres cartas" loading=lazy width=600 height=1298></div><img src="../assets/fig_hermit.webp" class="fig" alt="" loading=lazy></section>
+<section class="stage wide pair" id="pair"><div class="pad"><h2><i>Cada uno sus cartas,</i><br>una sola lectura</h2><p>Con tu pareja o una amistad, tres cartas cada uno. En un móvil o en dos.</p></div><i class="orb" style="--x:9%;--y:12%;--d:170px;--t:11s;--c:#7c5cf080"></i><i class="orb" style="--x:37%;--y:18%;--d:110px;--t:9s;--c:#f0609a80"></i>
+  <div class="ph glass"><img src="../assets/pairresult_es.webp" class="" alt="Cada uno sus cartas, una sola lectura" loading=lazy width=600 height=1298></div><div class="duo"><img src="../assets/card_18.webp" class="card" alt="" loading=lazy><img src="../assets/card_17.webp" class="card" alt="" loading=lazy></div></section>
+<div class="row">
+<section class="stage saju" id="saju"><div class="han" aria-hidden="true" lang="zh-Hant"><span style="color:#c0392b">丙</span><span style="color:#1f7a48">寅</span><span style="color:#1f7a48">甲</span><span style="color:#24509c">子</span><span style="color:#5c5f6b">庚</span><span style="color:#24509c">子</span><span style="color:#5c5f6b">辛</span><span style="color:#a87716">未</span></div><div class="pad"><h2><i>Tu nacimiento</i><br>en ocho caracteres</h2><p>Tu saju de por vida, el de hoy y el año nuevo, en la Sala de Saju.</p></div><div class="ph glass"><img src="../assets/sajuresult_es.webp" class="" alt="Tu nacimiento en ocho caracteres" loading=lazy width=600 height=1298></div></section>
+<section class="stage zodiac dark"><div class="pad"><h2><i>Tu horóscopo</i><br>de hoy</h2><p>Recorre el cielo nocturno hasta encontrar tu signo.</p></div><div class="ph glass"><img src="../assets/zodiac_es.webp" class="" alt="Tu horóscopo de hoy" loading=lazy width=600 height=1298></div></section>
 </div>
-<main id="rooms"><section class="block cream"><div class="w split"><div><h2>Gírala desde<br>el aviso</h2><p>Una carta cuando llega el aviso a tu hora. La lectura se lee en un minuto.</p></div><div class="stage"><div class="device"><video src="../assets/alert.mp4" poster="../assets/alert_poster.jpg" width="540" height="1206" autoplay muted loop playsinline preload="metadata" aria-label="Gírala desde el aviso"></video></div></div></div></section><section class="block pink flip"><div class="w split"><div><h2>Sácalas<br>en pareja</h2><p>Tú y tu pareja o amistad elegís tres cartas cada uno, y la lectura os mira a los dos. En un móvil o en dos.</p></div><div class="stage"><div class="device"><video src="../assets/pair.mp4" poster="../assets/pair_poster.jpg" width="540" height="1206" autoplay muted loop playsinline preload="metadata" aria-label="Sácalas en pareja"></video></div></div></div></section><section class="block night"><div class="w split"><div><h2>Las grandes dudas<br>tienen su sala</h2><p>Tarot Deep, Tarot en pareja, la Sala de Saju, la Sala de las Estrellas y la Biblioteca de Respuestas. Elige la sala que encaja con tu pregunta.</p></div><div class="stage"><div class="device"><img src="../assets/shot_rooms.jpg" alt="Las grandes dudas tienen su sala" loading="lazy" width="540" height="1200"></div></div></div></section><section class="block gold flip"><div class="w split"><div><h2>Saju, estrellas<br>y mucho más</h2><p>Tu saju de por vida, el saju de hoy, el año 2027, tu signo y el libro de respuestas. Hay mucho más que tarot.</p></div><div class="stage"><div class="device"><img src="../assets/scr_saju.webp" alt="Saju, estrellas y mucho más" loading="lazy" width="540" height="1200"></div></div></div></section>
-<section class="w more" id="faq"><h2 class="sm">Preguntas frecuentes</h2><div class="faq"><div><h3>¿De verdad es gratis?</h3><p>La carta del día es gratis. Salas como Tarot Deep o la Sala de Saju, y el arte de otras barajas, usan puntos. Puedes comprarlos en la app o ganarlos votando en tu diario.</p></div><div><h3>¿Dónde se guardan mis datos?</h3><p>Si inicias sesión, tus registros se guardan en Supabase para que los veas en otros dispositivos. Los detalles están en la <a href="../privacy.html">política de privacidad</a>.</p></div><div><h3>¿Y si quiero dejarlo?</h3><p>Ajustes › Eliminar cuenta en la app borra tu cuenta y tus registros al momento. Si ya desinstalaste la app, <a href="../delete-account.html">pide la eliminación aquí</a>.</p></div></div></section>
-<section class="w more" id="log" style="padding-top:0"><h2 class="sm">Novedades</h2><ul class="log"><li><b>0.1.1 · 11 dic 2026</b><span>Aspectos para la Biblioteca de Respuestas y la Sala de las Estrellas, el libro picante, pestañas de tienda más claras, mejoras en Teletransporte y cierre de sesión</span></li><li><b>0.1.0 · dic 2026</b><span>Primera versión: tarot diario, Tarot Deep, Tarot en pareja, Sala de Saju, Sala de las Estrellas, la Biblioteca de Respuestas, diario, tienda, widgets</span></li></ul></section>
+<section class="stage wide decks"><div class="pad"><h2><i>Elige la baraja</i><br>que va contigo</h2><p>La misma carta del Sol en tres barajas</p></div>
+  <div class="fan"><img src="../assets/card_19.webp" class="card" alt="" loading=lazy><img src="../assets/toy_19.webp" class="card" alt="" loading=lazy><img src="../assets/alien_19.webp" class="card" alt="" loading=lazy></div></section>
+<section class="more" id="faq"><h2>Preguntas frecuentes</h2><div class="faq"><i class="orb" style="--x:30%;--y:-34px;--d:120px;--t:11s;--c:#7c5cf08c"></i><i class="orb" style="--x:63%;--y:55%;--d:130px;--t:9s;--c:#f0609a80"></i><div class='glass'><h3>¿De verdad es gratis?</h3><p>La carta del día es gratis. Salas como Tarot Deep o la Sala de Saju, y el arte de otras barajas, usan puntos. Puedes comprarlos en la app o ganarlos votando en tu diario.</p></div><div class='glass'><h3>¿Dónde se guardan mis datos?</h3><p>Si inicias sesión, tus registros se guardan en Supabase para que los veas en otros dispositivos. Los detalles están en la <a href="../privacy.html">política de privacidad</a>.</p></div><div class='glass'><h3>¿Y si quiero dejarlo?</h3><p>Ajustes › Cuenta › Eliminar cuenta en la app borra tu cuenta y tus registros al momento. Si ya desinstalaste la app, <a href="../delete-account.html">pide la eliminación aquí</a>.</p></div></div></section>
+<section class="more" id="log"><h2>Novedades</h2><ul class="log"><li><b>0.2.1 · 22 dic 2026</b><span>Nuevo diseño en toda la app: un inicio que toma los colores de tu carta, el mapa de Explorar, Marcapáginas (antes la Biblioteca de Respuestas), una Sala de las Estrellas que gira y nuevas imágenes para compartir</span></li><li><b>0.1.1 · 11 dic 2026</b><span>Aspectos para la Biblioteca de Respuestas y la Sala de las Estrellas, el libro picante, pestañas de tienda más claras, mejoras en Teletransporte y cierre de sesión</span></li><li><b>0.1.0 · dic 2026</b><span>Primera versión: tarot diario, Tarot Deep, Tarot en pareja, Sala de Saju, Sala de las Estrellas, la Biblioteca de Respuestas, diario, tienda, widgets</span></li></ul></section>
 </main>
-<footer><div class="w">
-  <span>Gestionado por Daisy Tarot · <a href="mailto:daisytarot.help@gmail.com">daisytarot.help@gmail.com</a></span>
-  <nav><a href="../privacy.html">Política de privacidad</a><a href="../delete-account.html">Eliminar tu cuenta</a></nav>
-</div></footer>
+<footer><span>Gestionado por Daisy Tarot · <a href="mailto:daisytarot.help@gmail.com">daisytarot.help@gmail.com</a></span>
+  <nav><a href="../privacy.html">Política de privacidad</a><a href="../delete-account.html">Eliminar tu cuenta</a></nav></footer>
+<script>(function(){var d=document.getElementById('draw'),C=JSON.parse(d.dataset.cards),b=[].slice.call(d.querySelectorAll('button.fl')),m=d.querySelector('.msg');
+C.sort(function(){return Math.random()-.5});
+function el(t,x,c){var e=document.createElement(t);e.textContent=x;if(c)e.className=c;m.appendChild(e)}
+b.forEach(function(e,i){e.addEventListener('click',function(){var c=C[i],g=e.querySelectorAll('img')[1],small=innerWidth<861,w=small?136:Math.min(280,d.clientHeight*.36),k=w/e.offsetWidth;
+g.src=c[4];g.alt=c[0];b.forEach(function(o){o.classList.toggle('on',o===e);o.style.translate=o.style.scale=''});
+e.style.translate=(d.clientWidth*(small?.5:.33)-e.offsetLeft-e.offsetWidth/2)+'px '+((small?165:d.clientHeight/2)-e.offsetTop-e.offsetHeight/2)+'px';e.style.scale=k;
+d.classList.add('picked');m.className='msg res glass';if(small)d.scrollIntoView();m.textContent='';el('h2',c[0]);el('p',c[2],'kw');el('b',c[1]);el('p',c[3]);el('small',d.dataset.note)})})})()</script><script>(function(){var h=document.getElementById('how'),c=[].slice.call(h.querySelectorAll('.cap')),last=-1;
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;h.classList.add('live');
+function e(p,a,b){p=Math.max(0,Math.min(1,(p-a)/(b-a)));return p*p*(3-2*p)}
+function go(){var r=h.getBoundingClientRect(),p=Math.max(0,Math.min(1,-r.top/(r.height-innerHeight))),k=p<.2?0:p<.46?1:p<.64?2:3;
+[['--m',.12,.32],['--f',.3,.5],['--w',.42,.62],['--o',.62,.78],['--u',.82,.94]].forEach(function(v){h.style.setProperty(v[0],e(p,v[1],v[2]))});
+if(k!==last){last=k;c.forEach(function(x,i){x.classList.toggle('on',i===k);x.classList.toggle('past',i<k)})}}
+var q=0;function ask(){if(!q)q=requestAnimationFrame(function(){q=0;go()})}addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);go()})()</script>
 </body>
 </html>

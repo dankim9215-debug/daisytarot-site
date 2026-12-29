@@ -15,6 +15,7 @@
 <h1>데이지타로 개인정보처리방침</h1>
 <p class="muted">시행일: 2026년 12월 31일 (2026년 12월 24일 공지) · 운영자: 데이지타로 · 문의: daisytarot.help@gmail.com</p>
 <p><b>바뀌는 내용:</b> 앱의 각 단계까지 온 휴대폰 수를 세는 '익명 이용 통계'가 1항과 3항에 추가됩니다. 이 통계는 12월 31일 이후에 시작하며, 그전까지는 이 항목을 뺀 2026년 12월 10일 시행 방침이 적용됩니다. 이미 제공 중인 애플 로그인에 대한 설명도 1항과 2항에 더했습니다.</p>
+<p>2항의 해석 문장 생성 업체에 OpenAI를 더합니다(2026년 12월 29일 공지, 2027년 1월 5일 시행). 그전까지는 Anthropic만 쓰며, 전달되는 정보는 달라지지 않습니다.</p>
 
 <p>데이지타로(이하 "앱")는 타로 카드를 뽑고 해석을 받는 앱입니다. 이 방침은 앱이 어떤 정보를 왜 모으고, 어디에 맡기며, 언제 지우는지 설명합니다.</p>
 
@@ -37,7 +38,7 @@
 <table>
 <tr><th>업체</th><th>맡기는 일</th><th>위치</th></tr>
 <tr><td>Supabase</td><td>로그인, 데이터 저장, 서버 기능</td><td>호주(시드니)</td></tr>
-<tr><td>Anthropic (Claude)</td><td>카드·사주 해석 문장 생성. 카드 이름, 질문, 닉네임, 생년월일과 서버가 계산한 사주 원국(태어난 연·월·일·시의 간지, 성별)이 전달됩니다. '그 사람 마음'에서는 그 사람의 이름, 관계와 그 사람의 사주 원국, 그리고 내 닉네임(없으면 이름)도 전달됩니다</td><td>미국</td></tr>
+<tr><td>Anthropic 또는 OpenAI</td><td>카드·사주 해석 문장 생성(둘 중 한 곳의 AI를 쓰며, 2027년 1월 4일까지는 Anthropic만 씁니다). 카드 이름, 질문, 닉네임, 생년월일과 서버가 계산한 사주 원국(태어난 연·월·일·시의 간지, 성별)이 전달됩니다. '그 사람 마음'에서는 그 사람의 이름, 관계와 그 사람의 사주 원국, 그리고 내 닉네임(없으면 이름)도 전달됩니다</td><td>미국</td></tr>
 <tr><td>Google Firebase Cloud Messaging</td><td>푸시 알림 전달</td><td>미국</td></tr>
 <tr><td>Google (구글 로그인)</td><td>계정 인증</td><td>미국</td></tr>
 <tr><td>Apple (애플 로그인, 아이폰 앱)</td><td>계정 인증</td><td>미국</td></tr>
@@ -74,6 +75,7 @@
 <h1 lang="en">Daisy Tarot Privacy Policy</h1>
 <p class="muted" lang="en">Effective December 31, 2026 (announced December 24, 2026) · Operator: Daisy Tarot · Contact: daisytarot.help@gmail.com</p>
 <p lang="en"><b>What changes:</b> "anonymous usage counts", the number of installs that reached each step of the app, are added to sections 1 and 3. Counting starts no earlier than December 31; until then the policy effective December 10, 2026 applies, which is this one without that item. We also added Sign in with Apple, which the iPhone app already offers, to sections 1 and 2.</p>
+<p lang="en">OpenAI is added to section 2 as a company that may write the readings (announced December 29, 2026, effective January 5, 2027). Until then only Anthropic is used. What is sent does not change.</p>
 <div lang="en">
 <p>Daisy Tarot ("the app") lets you draw tarot cards and get readings. This policy explains what the app collects, why, who processes it, and when it is deleted.</p>
 <h2>1. What we collect and why</h2>
@@ -90,7 +92,7 @@
 </ul>
 <p>The app does not access contacts, location, photos or files. It has no ad SDKs and never sells your data or uses it for advertising.</p>
 <h2>2. Processors</h2>
-<p>Supabase (sign-in, storage, server functions; region Australia (Sydney)), Anthropic Claude (writing card and saju readings: card names, question, nickname, birth date and the Four Pillars chart the server calculates, with gender, are sent, and for "Their heart" also that person's name, your relationship and their chart, and your nickname (or your name if you have none); USA), Google Firebase Cloud Messaging (push delivery; USA), Google Sign-In (USA), Sign in with Apple (iPhone app; USA), Google geocoding on your phone (finding the coordinates of the birthplace you type in the Saju Room, yours or that of someone you add for "Their heart"; USA), Resend (forwarding support messages; USA). Data is sent over HTTPS, only as needed for these tasks.</p>
+<p>Supabase (sign-in, storage, server functions; region Australia (Sydney)), Anthropic or OpenAI (writing card and saju readings with the AI of one of the two, only Anthropic through January 4, 2027: card names, question, nickname, birth date and the Four Pillars chart the server calculates, with gender, are sent, and for "Their heart" also that person's name, your relationship and their chart, and your nickname (or your name if you have none); USA), Google Firebase Cloud Messaging (push delivery; USA), Google Sign-In (USA), Sign in with Apple (iPhone app; USA), Google geocoding on your phone (finding the coordinates of the birthplace you type in the Saju Room, yours or that of someone you add for "Their heart"; USA), Resend (forwarding support messages; USA). Data is sent over HTTPS, only as needed for these tasks.</p>
 <h2>3. Retention and deletion</h2>
 <p>Your account and records are kept until you delete your account. <b>Settings › Delete account</b> immediately deletes your account, profile (including saju details), records (including people you added for "Their heart"), readings and saju readings, points, Pair Tarot links and sessions (including your nickname on your partner's side), invites sent to your email, and push tokens. Partner emails entered for Pair Tarot invites are deleted once the invite ends (accepted, declined or after 7 days). The sign-in provider (Supabase) may keep security logs (such as IP addresses) for a limited time under its own policy. Support messages are kept apart from your account for one year to answer them, then deleted (ask us to delete them sooner). If you uninstalled the app, use the <a href="delete-account.html">account deletion request page</a>.</p>
 <p>Anonymous usage counts remain only as added-up numbers. They can't be told apart by person, so deleting your account does not change them.</p>
@@ -108,6 +110,7 @@
 <h1>デイジータロット プライバシーポリシー</h1>
 <p class="muted">施行日：2026年12月31日（2026年12月24日告知） · 運営者：デイジータロット · お問い合わせ：daisytarot.help@gmail.com</p>
 <p><b>変更点：</b>アプリの各段階に到達した端末の数を数える「匿名の利用統計」を第1項と第3項に追加します。この統計は12月31日以降に開始し、それまではこの項目を除いた2026年12月10日施行のポリシーが適用されます。また、iPhone 版アプリですでに提供している Apple でのサインインについて、第1項と第2項に追記しました。</p>
+<p>第2項の解釈文の作成を委託する会社に OpenAI を追加します（2026年12月29日告知、2027年1月5日施行）。それまでは Anthropic のみを使用し、送信される情報は変わりません。</p>
 <p>デイジータロット（以下「本アプリ」）は、タロットカードを引いて解釈を受け取れるアプリです。本ポリシーでは、本アプリが何の情報をなぜ収集し、誰が処理し、いつ削除するのかを説明します。</p>
 <h2>1. 収集する情報と利用目的</h2>
 <ul>
@@ -123,7 +126,7 @@
 </ul>
 <p>本アプリは連絡先、位置情報、写真、ファイルにアクセスしません。広告SDKを使用せず、データを販売したり広告に利用したりすることは一切ありません。</p>
 <h2>2. 処理委託先</h2>
-<p>Supabase（ログイン、データ保存、サーバー機能。リージョン：オーストラリア（シドニー））、Anthropic Claude（カードと四柱推命の解釈文の作成。カード名、質問、ニックネーム、生年月日、およびサーバーが計算した命式と性別が送信されます。「あの人の気持ち」では、その人の名前、関係、命式と、あなたのニックネーム（ない場合は名前）も送信されます。米国）、Google Firebase Cloud Messaging（プッシュ通知の配信。米国）、Google ログイン（米国）、Apple でのサインイン（iPhone 版アプリ。米国）、スマートフォン内蔵の Google ジオコーディング（四柱推命の部屋で入力した出生地（あなたのもの、および「あの人の気持ち」に登録した人のもの）の座標の検索。米国）、Resend（サポートへのお問い合わせの転送。米国）。データはこれらの業務に必要な範囲でのみ、HTTPS で送信されます。</p>
+<p>Supabase（ログイン、データ保存、サーバー機能。リージョン：オーストラリア（シドニー））、Anthropic または OpenAI（カードと四柱推命の解釈文の作成。いずれか一社の AI を使用し、2027年1月4日までは Anthropic のみを使用します。カード名、質問、ニックネーム、生年月日、およびサーバーが計算した命式と性別が送信されます。「あの人の気持ち」では、その人の名前、関係、命式と、あなたのニックネーム（ない場合は名前）も送信されます。米国）、Google Firebase Cloud Messaging（プッシュ通知の配信。米国）、Google ログイン（米国）、Apple でのサインイン（iPhone 版アプリ。米国）、スマートフォン内蔵の Google ジオコーディング（四柱推命の部屋で入力した出生地（あなたのもの、および「あの人の気持ち」に登録した人のもの）の座標の検索。米国）、Resend（サポートへのお問い合わせの転送。米国）。データはこれらの業務に必要な範囲でのみ、HTTPS で送信されます。</p>
 <h2>3. 保管と削除</h2>
 <p>アカウントと記録は、アカウントを削除するまで保管します。<b>設定 › アカウント削除</b>を押すと、アカウント、プロフィール（四柱推命の情報を含む）、記録（「あの人の気持ち」に登録した人を含む）、解釈と四柱推命の鑑定結果、ポイント、ペアタロットのつながりとセッション（相手側に残るあなたのニックネームを含む）、あなたのメールアドレス宛ての招待、プッシュ通知トークンがすぐに削除されます。ペアタロットの招待で入力した相手のメールアドレスは、招待が終了した時点（承諾、辞退、または7日経過）で削除します。ログインサービス（Supabase）は、自社のポリシーに基づき、セキュリティログ（IPアドレスなど）を一定期間保管する場合があります。サポートへのお問い合わせは、回答のためにアカウントとは分けて1年間保管した後に削除します（より早い削除をご希望の場合はお知らせください）。アプリをアンインストールした場合は、<a href="delete-account.html">アカウント削除リクエストページ</a>をご利用ください。</p>
 <p>匿名の利用統計は合計した数字としてのみ残ります。誰のものか区別できないため、アカウントを削除しても変わりません。</p>
